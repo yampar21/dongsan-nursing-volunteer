@@ -120,7 +120,7 @@
     mask-image:radial-gradient(700px 420px at 62% 12%, #000 0%, transparent 78%);
     opacity:.7;
   }
-  .hero-inner{position:relative;padding:104px 0 96px;text-align:center}
+  .hero-inner{position:relative;padding-top:104px;padding-bottom:96px;text-align:center}
   .hero-chip{
     display:inline-flex;align-items:center;gap:8px;
     padding:9px 16px;border-radius:var(--pill);
@@ -146,7 +146,7 @@
   .hero-stats b{display:block;font-size:24px;font-weight:700;letter-spacing:-0.03em;color:#fff;line-height:1.2}
   .hero-stats span{display:block;margin-top:6px;font-size:13px;line-height:1.55;color:#9BA2B0}
   @media (max-width:860px){
-    .hero-inner{padding:72px 0 72px}
+    .hero-inner{padding-top:72px;padding-bottom:72px}
     .hero-stats{grid-template-columns:repeat(2,1fr);margin-top:52px}
     .hero-stats div:nth-child(odd){border-left:0}
     .hero-stats div:nth-child(n+3){border-top:1px solid rgba(255,255,255,.08)}
@@ -369,7 +369,7 @@
       radial-gradient(600px 380px at 8% 100%, rgba(51,102,255,.22), transparent 66%),
       #0C0D11;
   }
-  .final-inner{padding:clamp(72px,9vw,116px) 0;text-align:center;position:relative}
+  .final-inner{padding-top:clamp(72px,9vw,116px);padding-bottom:clamp(72px,9vw,116px);text-align:center;position:relative}
   .final h2{font-size:clamp(26px,3.6vw,42px);line-height:1.32;letter-spacing:-0.045em;max-width:760px;margin:0 auto}
   .final p{margin:18px auto 0;color:#A8AEBC;font-size:16px;line-height:1.75;max-width:600px}
   .final .hero-cta{margin-top:34px}
