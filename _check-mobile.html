@@ -25,7 +25,7 @@
       if (y) f.contentWindow.scrollTo(0, y);
     } catch (e) {}
   });
-  f.src = 'index.html' + (to ? '#' + to : '');
+  f.src = 'index.html?cb=' + Date.now() + (to ? '#' + to : '');
 </script>
 </body>
 </html>
