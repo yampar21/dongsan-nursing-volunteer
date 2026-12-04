@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>동산 간호봉사단 | 간호사가 찾아가는 지역 건강 돌봄</title>
-<meta name="description" content="동산 간호봉사단은 간호사를 중심으로 지역 어르신 가정을 방문해 건강 상태와 복약을 확인하고, 필요한 의료·복지·돌봄으로 연결하는 봉사단입니다. 고양시문촌9종합사회복지관, 창릉동, 대화노인종합복지관과 협업합니다." />
+<meta name="description" content="동산 간호봉사단은 간호사를 중심으로 지역 어르신 가정을 방문해 건강 상태와 복약을 확인하고, 필요한 의료·복지·돌봄으로 연결하는 자원봉사단입니다. 고양시문촌9종합사회복지관, 창릉동, 대화노인종합복지관과 협업합니다." />
 <meta property="og:title" content="동산 간호봉사단 | 간호사가 찾아가는 지역 건강 돌봄" />
 <meta property="og:description" content="월 1회, 지역 어르신 가정을 방문해 기초 건강 확인과 복약지도, 건강상담을 진행하고 필요한 돌봄으로 연결합니다." />
 <meta property="og:type" content="website" />
@@ -126,6 +126,7 @@
   .who-row:first-of-type{border-top:none;padding-top:0}
   .who-row dt{flex:0 0 74px;font-size:13px;color:var(--muted);font-weight:600}
   .who-row dd{margin:0;font-size:14.5px;line-height:1.6}
+  .who-row dd small{display:block;color:#5C6B69;font-size:12.5px;line-height:1.5;margin-top:2px}
   @media (max-width:860px){.about-grid{grid-template-columns:1fr;gap:28px}}
 
   /* history */
@@ -184,7 +185,7 @@
   }
 
   /* press */
-  .press{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .press{display:grid;grid-template-columns:1fr;gap:18px;max-width:840px}
   .press-card{
     display:block;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
     padding:22px 22px 20px;transition:.15s;color:inherit;
@@ -195,7 +196,6 @@
   .press-card h3{font-size:16px;margin:8px 0 8px;line-height:1.5}
   .press-card p{margin:0;font-size:13.5px;color:#54615E;line-height:1.65}
   .press-card .go{display:inline-block;margin-top:12px;font-size:13px;font-weight:700;color:var(--teal)}
-  @media (max-width:760px){.press{grid-template-columns:1fr}}
 
   /* contact */
   section.contact{background:var(--teal-deep);color:#EAF3F1}
@@ -212,7 +212,6 @@
 
   footer{background:#093E3B;color:#8FB3AF;font-size:12.5px;padding:26px 0;line-height:1.8}
   footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
-  footer img{height:22px;opacity:.9;filter:brightness(0) invert(1);opacity:.75}
   footer a{color:#BFD6D3}
 </style>
 </head>
@@ -236,7 +235,7 @@
         <li><a href="#press">보도</a></li>
       </ul>
     </nav>
-    <a class="tel" href="tel:0319192949">031-919-2949</a>
+    <a class="tel" href="tel:01073212949">010-7321-2949</a>
   </div>
 </header>
 
@@ -249,10 +248,10 @@
       <p>
         동산 간호봉사단은 간호사를 중심으로 지역 어르신의 가정을 방문해
         혈압·혈당 같은 기초 건강과 복약 상태를 확인하고, 건강상담을 통해
-        필요한 의료·복지·돌봄으로 연결하는 봉사단입니다.
+        필요한 의료·복지·돌봄으로 연결하는 자원봉사단입니다.
       </p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="tel:0319192949">협업·참여 문의 031-919-2949</a>
+        <a class="btn btn-primary" href="tel:01073212949">협업·참여 문의 010-7321-2949</a>
         <a class="btn btn-ghost" href="#activities">활동 이력 보기</a>
       </div>
 
@@ -260,7 +259,7 @@
         <div class="stat"><b>월 1회</b><span>협력 기관과 함께하는<br />정기 가정 방문</span></div>
         <div class="stat"><b>4개 기관</b><span>문촌9복지관·창릉동·<br />대화노인종합복지관 협업</span></div>
         <div class="stat"><b>30년</b><span>단장 간호 경력<br />(수간호사 출신)</span></div>
-        <div class="stat"><b>2016년~</b><span>장기요양·방문간호<br />현장 경험 기반</span></div>
+        <div class="stat"><b>10명 · 40명</b><span>2026 사업 봉사자·대상자<br />(계획 기준)</span></div>
       </div>
     </div>
   </div>
@@ -268,7 +267,7 @@
   <section id="about">
     <div class="wrap">
       <div class="sec-head">
-        <p class="eyebrow">소개 &amp; 운영 주체</p>
+        <p class="eyebrow">단체 소개</p>
         <h2>병원 문턱이 높은 어르신 곁으로<br />간호의 시선이 먼저 갑니다.</h2>
         <p class="lead">
           거동이 불편하거나 의료기관 이용이 어려운 어르신은 몸의 변화를 말로 꺼내기 어렵습니다.
@@ -279,14 +278,15 @@
       <div class="about-grid">
         <div>
           <p>
-            동산 간호봉사단은 <strong>동산실버케어</strong>(주간보호·방문요양·방문간호 통합재가센터)가 운영하는
-            간호 전문 봉사단입니다. 30년 넘게 간호 현장에서 일해 온 조명숙 단장과 김준현 대표가
-            장기요양 현장에서 만난 경험을 지역 사회의 돌봄 사각지대로 넓혀 왔습니다.
+            동산 간호봉사단은 수간호사 출신 <strong>조명숙 단장</strong>을 중심으로
+            간호·의료 전문 인력과 지역 봉사자들이 함께하는 <strong>자원봉사단</strong>입니다.
+            복지관과 행정복지센터, 고양시자원봉사센터가 손잡은 방문간호 봉사에 참여하며
+            지역 사회의 돌봄 사각지대를 살펴 왔습니다.
           </p>
           <p>
             활동의 중심은 <strong>방문간호 봉사</strong>입니다. 혈압·맥박·산소포화도·혈당을 측정하고,
             복용약과 식사·수면·낙상 위험을 확인한 뒤, 그 자리에서 건강상담과 복약지도를 진행합니다.
-            필요하면 진료과 안내, 보건소·복지관·행정복지센터 연계, 장기요양 서비스 안내까지 이어집니다.
+            필요하면 진료과 안내, 보건소·복지관·행정복지센터 연계로 이어집니다.
           </p>
           <p>
             한 번 방문하고 끝내지 않습니다. 대상자별로 다음 방문에서 확인할 항목을 남기고,
@@ -299,13 +299,14 @@
         </div>
 
         <aside class="who-card">
-          <h3>운영 주체</h3>
+          <h3>단체 정보</h3>
           <dl style="margin:0">
             <div class="who-row"><dt>단체</dt><dd>동산 간호봉사단</dd></div>
-            <div class="who-row"><dt>단장</dt><dd>조명숙<br /><small style="color:#5C6B69">동산실버케어 대표원장 · 간호경력 30년 · 수간호사 출신</small></dd></div>
+            <div class="who-row"><dt>단장</dt><dd>조명숙<small>수간호사 출신 · 간호경력 30년</small></dd></div>
             <div class="who-row"><dt>대표</dt><dd>김준현</dd></div>
-            <div class="who-row"><dt>운영</dt><dd>동산실버케어<br /><small style="color:#5C6B69">주간보호 · 방문요양 · 방문간호 통합재가센터</small></dd></div>
-            <div class="who-row"><dt>소재</dt><dd>경기도 고양시 일산서구 고봉로 291<br />에이스스타디움 4층 401호</dd></div>
+            <div class="who-row"><dt>활동 지역</dt><dd>고양특례시 일원<small>문촌9 · 창릉동 · 덕이동</small></dd></div>
+            <div class="who-row"><dt>소속 사업</dt><dd>2026 고양시자원봉사센터 시민참여 봉사활동 지원사업<small>「간호사와 함께하는 ‘약손’ 건강 돌봄」</small></dd></div>
+            <div class="who-row"><dt>참여 문의</dt><dd>010-7321-2949<small>yampar@gmail.com</small></dd></div>
           </dl>
         </aside>
       </div>
@@ -316,28 +317,18 @@
     <div class="wrap">
       <div class="sec-head">
         <p class="eyebrow">인증·수상 및 주요 연혁</p>
-        <h2>현장에서 쌓아 온 기록</h2>
+        <h2>봉사 현장에서 쌓아 온 기록</h2>
       </div>
 
       <ul class="years">
         <li>
-          <span class="yr">2016</span>
-          <span class="txt">동산실버케어 설립, 장기요양 현장 시작
-            <small>간호봉사단 활동의 모체가 된 통합재가센터 운영</small></span>
+          <span class="yr">2025. 03.</span>
+          <span class="txt">문촌9종합사회복지관 「우리동네 건강지킴이」 첫 방문간호 봉사
+            <small>건강팀·상담팀 2개 팀 운영, 바이탈 측정과 1차 상담</small></span>
         </li>
         <li>
-          <span class="yr">2018</span>
-          <span class="txt">김준현 대표 운영 합류 · 첫 장기요양기관 평가 A등급
-            <small>첫 평가에서 A등급을 받으며 운영 기반을 다짐</small></span>
-        </li>
-        <li class="hl">
-          <span class="yr">2019</span>
-          <span class="txt">장기요양기관 평가 <strong>최우수 기관 방문간호 A등급</strong></span>
-        </li>
-        <li class="hl">
-          <span class="yr">2021</span>
-          <span class="txt"><strong>국민건강보험공단 감사장</strong>
-            <small>통합재가서비스 예비사업 참여, 장기요양보험제도 발전에 기여한 공로</small></span>
+          <span class="yr">2025. 05.</span>
+          <span class="txt">2025 고바시V 참가 신청<small>고양시자원봉사센터 주관 자원봉사 프로젝트</small></span>
         </li>
         <li>
           <span class="yr">2025</span>
@@ -359,8 +350,8 @@
       </ul>
 
       <div class="note">
-        2016년은 동산실버케어(센터)의 설립 연도입니다. 동산 간호봉사단은 이 간호·돌봄 현장의 경험을 바탕으로
-        지역 사회 방문간호 봉사를 이어 왔습니다.
+        위 연혁은 봉사단의 인증·수상과 봉사 활동 기록만 정리한 것입니다.
+        봉사단은 지역 사회의 건강 돌봄을 목적으로 활동하며, 어떤 영리 활동도 하지 않습니다.
       </div>
     </div>
   </section>
@@ -392,7 +383,7 @@
           <span class="num">3</span>
           <h3>필요 시 의료·복지 연계</h3>
           <span class="time">필요 시 10분</span>
-          <p>진료가 필요하면 진료과와 지역 병원을 안내하고, 돌봄이 필요하면 복지관·행정복지센터·장기요양 서비스로 연결합니다.</p>
+          <p>진료가 필요하면 진료과와 지역 병원을 안내하고, 돌봄이 필요하면 복지관·행정복지센터·보건소의 공적 돌봄 서비스로 연결합니다.</p>
         </article>
       </div>
 
@@ -407,7 +398,7 @@
     <div class="wrap">
       <div class="sec-head">
         <p class="eyebrow">전체 활동 이력</p>
-        <h2>2025–2026년 방문간호·의료봉사·지역 나눔</h2>
+        <h2>2025–2026년 방문간호·의료봉사</h2>
         <p class="lead">기관 협업과 활동 내용 중심으로 정리했습니다. 대상 어르신의 개인정보는 포함하지 않습니다.</p>
       </div>
 
@@ -424,13 +415,6 @@
           <div class="body">
             <h3>2025 고바시V 참가 신청</h3>
             <p>고양시자원봉사센터 주관 자원봉사 프로젝트에 단장 명의로 참가 신청.</p>
-          </div>
-        </li>
-        <li>
-          <span class="date">2025. 10. 09.</span>
-          <div class="body">
-            <h3>동산실버케어 10주년 「100세 시대 100그릇 나눔+감사행사」</h3>
-            <p>지역 어르신과 주민을 모시고 국수를 나누는 지역 나눔 행사. 자원봉사자들과 함께 운영.</p>
           </div>
         </li>
         <li>
@@ -472,7 +456,7 @@
           <span class="date">2026. 11. 25.</span>
           <div class="body">
             <h3>문촌9복지관 협업 방문간호봉사</h3>
-            <p>대상자 4명. 고혈당·화상·낙상 위험 대상자를 확인하고 방문간호, 치매가족휴가제 등 서비스 연계를 제안.</p>
+            <p>대상자 4명. 고혈당·화상·낙상 위험 대상자를 확인하고 치매가족휴가제 등 공적 돌봄 서비스 연계를 제안.</p>
           </div>
         </li>
         <li>
@@ -496,9 +480,9 @@
   <section id="press">
     <div class="wrap">
       <div class="sec-head">
-        <p class="eyebrow">언론 보도 및 공식 기록</p>
+        <p class="eyebrow">공식 기록</p>
         <h2>공개된 기록으로 확인한 활동</h2>
-        <p class="lead">아래 링크는 원문으로 연결됩니다.</p>
+        <p class="lead">봉사단의 활동을 직접 다룬 공식 기록만 실었습니다. 아래 링크는 원문으로 연결됩니다.</p>
       </div>
 
       <div class="press">
@@ -507,41 +491,6 @@
           <h3>시민참여 봉사활동 지원사업 9월 활동 공유</h3>
           <p>9월 17일 동산간호봉사단의 「간호사와 함께하는 ‘약손’ 건강 돌봄」. 창릉동행정복지센터 협조로 독거어르신 가정 5곳을 방문해 건강상담과 복약지도, 간단한 운동을 안내했습니다.</p>
           <span class="go">원문 보기 →</span>
-        </a>
-
-        <a class="press-card" href="https://goyang-senior.com/local-news/20834/" target="_blank" rel="noopener">
-          <span class="src">고양시니어신문</span><span class="dt">2025. 10. 14.</span>
-          <h3>동산실버케어 일산중산점, ‘100세 시대 100그릇 나눔+감사행사’ 성료</h3>
-          <p>조명숙 원장의 간호봉사단 운영과 함께 2019년 방문간호 A등급, 2021년 국민건강보험공단 감사장, 2025년 통합자원봉사지원단 위촉·고바시V 감사패를 소개했습니다.</p>
-          <span class="go">원문 보기 →</span>
-        </a>
-
-        <a class="press-card" href="https://www.ilsanmedia.com/news/articleView.html?idxno=1938" target="_blank" rel="noopener">
-          <span class="src">일산미디어</span><span class="dt">2025. 10. 13.</span>
-          <h3>동산실버케어 주간보호센터 일산중산점 “100세 시대, 100그릇 나눔” 잔치</h3>
-          <p>조명숙 원장의 간호 경력과 수간호사 출신 배경, 간호봉사단 운영, 통합돌봄·무료급식 등 지역 연계 활동을 함께 다뤘습니다.</p>
-          <span class="go">원문 보기 →</span>
-        </a>
-
-        <a class="press-card" href="https://koreabizjournal.kr/ko-kr/articles/403" target="_blank" rel="noopener">
-          <span class="src">코리아비즈저널</span><span class="dt">2026. 11. 10.</span>
-          <h3>경기 고양시 동산실버케어 김준현 대표, 기술과 지역사회를 연결해 사람 중심의 돌봄을 실현하다</h3>
-          <p>2016년 설립과 2018년 운영 합류, 첫 장기요양기관 평가 A등급, 약 200평 규모의 돌봄 현장과 지역 자원봉사자 협업을 인터뷰로 정리했습니다.</p>
-          <span class="go">원문 보기 →</span>
-        </a>
-
-        <a class="press-card" href="https://n.news.naver.com/mnews/article/468/0001250678" target="_blank" rel="noopener">
-          <span class="src">스포츠서울</span><span class="dt">2026. 06. 29.</span>
-          <h3>‘병원 문턱 높았던 외국인들’…20년 의료봉사 ‘다함봉사단’, 의료 사각지대 품었다</h3>
-          <p>다함봉사단의 외국인 근로자 무료 진료 현장에 동산주간보호센터 간호팀이 함께한 합동 봉사 기록입니다.</p>
-          <span class="go">원문 보기 →</span>
-        </a>
-
-        <a class="press-card" href="https://dongsansilver.co.kr" target="_blank" rel="noopener">
-          <span class="src">동산실버케어</span><span class="dt">운영 기관</span>
-          <h3>동산실버케어 | 일산 주간보호·방문요양·방문간호</h3>
-          <p>봉사단을 운영하는 통합재가센터의 서비스와 「2026 시민참여 봉사활동 지원사업 ‘약손’ 건강 돌봄」 소개를 확인할 수 있습니다.</p>
-          <span class="go">홈페이지 보기 →</span>
         </a>
       </div>
     </div>
@@ -552,22 +501,22 @@
       <p class="eyebrow" style="color:#9FC3BF">기관 협업 및 참여 문의</p>
       <h2>함께할 기관과 봉사자를 기다립니다.</h2>
       <p class="lead">
-        복지관·행정복지센터·보건기관과의 방문간호 협업, 간호사·간호학생 봉사 참여, 지역 나눔 행사 협력을 환영합니다.
+        복지관·행정복지센터·보건기관과의 방문간호 협업, 간호사·간호학생 봉사 참여를 환영합니다.
         대상자 발굴부터 일정 조율까지 함께 맞춰 진행합니다.
       </p>
 
       <div class="contact-grid">
         <div>
           <div class="k">전화</div>
-          <div class="v"><a href="tel:0319192949">031-919-2949</a><small>대표 010-7321-2949</small></div>
+          <div class="v"><a href="tel:01073212949">010-7321-2949</a><small>동산 간호봉사단 대표</small></div>
         </div>
         <div>
           <div class="k">이메일</div>
-          <div class="v"><a href="mailto:joon@dongsansilver.co.kr">joon@dongsansilver.co.kr</a></div>
+          <div class="v"><a href="mailto:yampar@gmail.com">yampar@gmail.com</a></div>
         </div>
         <div>
-          <div class="k">주소</div>
-          <div class="v">경기도 고양시 일산서구 고봉로 291<br />에이스스타디움 4층 401호<small>동산실버케어 · 일산2동 행정복지센터 맞은편</small></div>
+          <div class="k">활동 지역</div>
+          <div class="v">고양특례시 일원<small>문촌9 · 창릉동 · 덕이동 (협력 기관 일정에 따름)</small></div>
         </div>
       </div>
     </div>
@@ -578,13 +527,10 @@
 <footer>
   <div class="wrap">
     <div>
-      동산 간호봉사단 · 운영: 동산실버케어 (주간보호 · 방문요양 · 방문간호)<br />
-      경기도 고양시 일산서구 고봉로 291 에이스스타디움 4층 401호 · <a href="tel:0319192949">031-919-2949</a>
+      동산 간호봉사단 · 지역사회 건강을 살피는 간호·의료 자원봉사단<br />
+      고양특례시 일원에서 활동합니다 · <a href="tel:01073212949">010-7321-2949</a> · <a href="mailto:yampar@gmail.com">yampar@gmail.com</a>
     </div>
-    <div style="display:flex;align-items:center;gap:14px">
-      <img src="assets/dongsan-logo.png" alt="동산실버케어" height="22" loading="lazy" />
-      <span>© 2026 동산 간호봉사단</span>
-    </div>
+    <div>© 2026 동산 간호봉사단</div>
   </div>
 </footer>
 
