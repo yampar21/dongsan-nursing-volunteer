@@ -260,7 +260,7 @@
     content:"";position:absolute;inset:auto -30% -60% auto;width:70%;height:120%;
     background:radial-gradient(closest-side,rgba(51,102,255,.16),transparent 70%);
   }
-  .step-media svg{width:96px;height:96px;position:relative}
+  .step-media svg{width:112px;height:112px;position:relative}
   .step-body{padding:22px 8px 0}
   .step-no{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;color:var(--blue);letter-spacing:.02em}
   .step-body h3{margin-top:10px;font-size:18.5px;line-height:1.4;letter-spacing:-0.035em}
@@ -340,7 +340,7 @@
   .faq-q .pm::after{width:1.6px;height:14px}
   .faq-item.open .faq-q .pm::after{transform:translate(-50%,-50%) rotate(90deg);opacity:0}
   .faq-item.open .faq-q .pm::before{background:var(--blue)}
-  .faq-item.open .faq-q{color:var(--blue)}
+  .faq-item.open .faq-q{color:var(--ink)}
   .faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s cubic-bezier(.25,.8,.25,1)}
   .faq-item.open .faq-a{grid-template-rows:1fr}
   .faq-a>div{overflow:hidden}
@@ -356,25 +356,26 @@
 
   /* ---------- final cta ---------- */
   .final{
-    position:relative;overflow:hidden;color:#fff;
+    padding:0;position:relative;overflow:hidden;color:#fff;
     background:
       radial-gradient(720px 420px at 80% 0%, rgba(51,102,255,.42), transparent 62%),
       radial-gradient(600px 380px at 8% 100%, rgba(51,102,255,.22), transparent 66%),
       #0C0D11;
   }
-  .final-inner{padding:clamp(64px,8vw,104px) 0;text-align:center;position:relative}
+  .final-inner{padding:clamp(72px,9vw,116px) 0;text-align:center;position:relative}
   .final h2{font-size:clamp(26px,3.6vw,42px);line-height:1.32;letter-spacing:-0.045em;max-width:760px;margin:0 auto}
   .final p{margin:18px auto 0;color:#A8AEBC;font-size:16px;line-height:1.75;max-width:600px}
   .final .hero-cta{margin-top:34px}
   .final .tiny{margin-top:26px;font-size:13px;color:#767C8A}
 
   /* ---------- footer ---------- */
-  .site-footer{background:#fff;border-top:1px solid var(--line);padding:44px 0 40px;font-size:13px;color:var(--muted)}
+  .site-footer{background:#fff;border-top:1px solid var(--line);padding:44px 0 104px;font-size:13px;color:var(--muted)}
+  @media (max-width:680px){.site-footer{padding-bottom:132px}}
   .footer-top{display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center;justify-content:space-between;padding-bottom:24px;border-bottom:1px solid var(--line)}
   .footer-links{display:flex;flex-wrap:wrap;gap:22px;font-weight:600;color:var(--ink-70)}
   .footer-links a:hover{color:var(--blue)}
   .footer-meta{margin-top:22px;display:grid;gap:6px;line-height:1.7}
-  .footer-meta a{font-weight:600;color:var(--ink-org,#3C3F46)}
+  .footer-meta a{font-weight:600;color:var(--ink-70)}
   .footer-meta a:hover{color:var(--blue)}
   .copyright{margin-top:20px;color:var(--muted-2);font-size:12.5px}
 
@@ -505,8 +506,7 @@
         </article>
         <article class="pain reveal">
           <svg class="ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <rect x="6" y="14" width="28" height="14" rx="7" transform="rotate(-35 20 21)"/>
-            <path d="M15 22.5l10.5-7.3"/><path d="M18.5 25l10.5-7.3"/>
+            <g transform="rotate(-42 20 20)"><rect x="8" y="14" width="24" height="12" rx="6"/><path d="M20 14v12"/></g>
           </svg>
           <h3>약과 만성질환이 있는 어르신</h3>
           <p>복용약과 혈압·혈당을 확인하고 복약지도를 합니다.</p>
