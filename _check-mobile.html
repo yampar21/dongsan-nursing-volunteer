@@ -12,7 +12,9 @@
 <body>
 <div id="wrap"><iframe id="f" title="모바일 미리보기"></iframe></div>
 <script>
-  var to = new URLSearchParams(location.search).get('to') || '';
+  var q = new URLSearchParams(location.search);
+  var to = q.get('to') || '';
+  var y = parseInt(q.get('y') || '0', 10);
   var f = document.getElementById('f');
   f.addEventListener('load', function () {
     try {
@@ -20,6 +22,7 @@
       var st = d.createElement('style');
       st.textContent = 'html{scrollbar-width:none}::-webkit-scrollbar{width:0;height:0;display:none}';
       d.head.appendChild(st);
+      if (y) f.contentWindow.scrollTo(0, y);
     } catch (e) {}
   });
   f.src = 'index.html' + (to ? '#' + to : '');
