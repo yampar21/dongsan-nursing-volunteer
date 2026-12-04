@@ -1,11 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="동산 간호봉사단">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#4E7BFF"/>
-      <stop offset="1" stop-color="#2A55D6"/>
-    </linearGradient>
-  </defs>
-  <rect width="64" height="64" rx="16" fill="url(#g)"/>
-  <path d="M32 48.6c-.9 0-1.8-.34-2.45-.97L19.1 36.9c-3.8-3.66-4-9.5-.44-13.06 3.4-3.4 8.96-3.26 12.27.49l1.07 1.2 1.07-1.2c3.31-3.75 8.87-3.89 12.27-.49 3.56 3.56 3.36 9.4-.44 13.06L34.45 47.63c-.65.63-1.55.97-2.45.97z" fill="#FFFFFF"/>
-  <polyline points="23.5,31.6 28.4,31.6 30.6,27.3 33.4,36.4 35.6,31.6 40.5,31.6" fill="none" stroke="#3366FF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <title>동산 간호봉사단</title>
+  <rect width="64" height="64" rx="14" fill="#FFFFFF"/>
+  <clipPath id="mark"><rect x="3.00" y="29.51" width="58.00" height="14.70" rx="0"/></clipPath>
+  <g fill="#3C8081" clip-path="url(#mark)">
+    <circle cx="3.13" cy="44.20" r="14.70"/>
+    <circle cx="32.07" cy="44.20" r="14.70"/>
+    <circle cx="60.87" cy="44.20" r="14.70"/>
+  </g>
+  <circle cx="17.43" cy="24.65" r="4.86" fill="#EB6959"/>
+  <circle cx="46.57" cy="24.65" r="4.86" fill="#EB6959"/>
 </svg>
