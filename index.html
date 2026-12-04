@@ -4,279 +4,529 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>동산 간호봉사단 | 간호사가 찾아가는 지역 건강 돌봄</title>
-<meta name="description" content="동산 간호봉사단은 간호사를 중심으로 지역 어르신 가정을 방문해 건강 상태와 복약을 확인하고, 필요한 의료·복지·돌봄으로 연결하는 자원봉사단입니다. 고양시문촌9종합사회복지관, 창릉동, 대화노인종합복지관과 협업합니다." />
+<meta name="description" content="동산 간호봉사단은 간호사를 중심으로 지역 어르신 가정을 방문해 건강 상태와 복약을 확인하고, 필요한 의료·복지·돌봄으로 연결하는 자원봉사단입니다. 고양시문촌9종합사회복지관, 창릉동, 대화노인종합복지관과 협업합니다. 협업·참여 문의 031-977-2332." />
 <meta property="og:title" content="동산 간호봉사단 | 간호사가 찾아가는 지역 건강 돌봄" />
-<meta property="og:description" content="월 1회, 지역 어르신 가정을 방문해 기초 건강 확인과 복약지도, 건강상담을 진행하고 필요한 돌봄으로 연결합니다." />
+<meta property="og:description" content="월 1회, 지역 어르신 가정을 방문해 기초 건강 확인과 복약지도, 건강상담을 진행하고 필요한 돌봄으로 연결합니다. 협업·참여 문의 031-977-2332." />
 <meta property="og:type" content="website" />
+<meta name="theme-color" content="#3366FF" />
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
 <style>
   :root{
-    --teal:#12726C;
-    --teal-deep:#0C4F4B;
-    --teal-soft:#E8F2F0;
-    --coral:#FD5F52;
-    --ink:#1C2B2A;
-    --muted:#5C6B69;
-    --line:#E3E8E6;
-    --bg:#FBFAF7;
-    --card:#FFFFFF;
-    --radius:14px;
+    --blue:#3366FF;
+    --blue-700:#2A55D6;
+    --blue-050:#EEF2FF;
+    --blue-100:#DCE4FF;
+    --blue-200:#B9C8FF;
+    --ink:#17171A;
+    --ink-70:#3C3F46;
+    --muted:#6E7481;
+    --muted-2:#9AA0AA;
+    --bg:#FFFFFF;
+    --soft:#F7F8FA;
+    --line:#EBECEF;
+    --dark:#0E0F13;
+    --r-xl:28px;
+    --r-lg:24px;
+    --r-md:16px;
+    --pill:999px;
+    --max:1180px;
+    --pad:24px;
   }
   *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   body{
     margin:0;background:var(--bg);color:var(--ink);
-    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans KR",sans-serif;
-    font-size:17px;line-height:1.75;letter-spacing:-0.01em;
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
+    font-size:17px;line-height:1.7;letter-spacing:-0.01em;
     -webkit-font-smoothing:antialiased;
+    word-break:keep-all;
   }
-  a{color:var(--teal);text-decoration:none}
-  a:hover{text-decoration:underline}
-  img{max-width:100%;display:block}
-  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
-  .eyebrow{
-    font-size:13px;letter-spacing:.08em;font-weight:700;color:var(--teal);
-    text-transform:none;margin:0 0 14px;
-  }
-  h1,h2,h3{letter-spacing:-0.03em;line-height:1.35;margin:0}
-  h2{font-size:30px;font-weight:700}
-  .lead{color:var(--muted);font-size:17px}
+  h1,h2,h3,h4{letter-spacing:-0.035em;line-height:1.28;margin:0;font-weight:700}
+  p{margin:0}
+  a{color:inherit;text-decoration:none}
+  img,svg{display:block;max-width:100%}
+  button{font:inherit;color:inherit}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad);width:100%}
+  .skip{position:absolute;left:-9999px;top:0;background:#fff;color:var(--ink);padding:12px 16px;border-radius:12px;z-index:100}
+  .skip:focus{left:16px;top:16px}
+  :focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:8px}
 
-  /* header */
-  header{
-    position:sticky;top:0;z-index:20;background:rgba(251,250,247,.92);
-    backdrop-filter:saturate(140%) blur(8px);border-bottom:1px solid var(--line);
+  /* ---------- header ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.86);
+    -webkit-backdrop-filter:saturate(180%) blur(14px);
+    backdrop-filter:saturate(180%) blur(14px);
+    border-bottom:1px solid transparent;
+    transition:border-color .25s ease, box-shadow .25s ease;
   }
-  .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
-  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
-  .brand:hover{text-decoration:none}
-  .brand .mark{
-    width:30px;height:30px;border-radius:50%;
-    background:radial-gradient(circle at 30% 30%, #1A8A83, #0C4F4B);
-    position:relative;flex:0 0 auto;
+  .site-header.is-scrolled{border-bottom-color:var(--line);box-shadow:0 6px 24px rgba(16,24,40,.05)}
+  .nav{display:flex;align-items:center;gap:24px;height:70px}
+  .brand{display:flex;align-items:center;gap:11px;flex:0 0 auto}
+  .brand .mark{width:34px;height:34px;border-radius:11px;flex:0 0 auto;box-shadow:0 4px 12px rgba(51,102,255,.24)}
+  .brand-name{display:block;font-weight:700;font-size:16.5px;letter-spacing:-0.025em;line-height:1.2}
+  .brand-sub{display:block;font-size:10px;letter-spacing:.12em;color:var(--muted-2);font-weight:600;margin-top:2px}
+  .nav-links{display:flex;align-items:center;gap:4px;margin-left:auto;list-style:none;padding:0;margin-block:0;margin-right:0}
+  .nav-links a{display:block;font-size:15px;font-weight:600;color:var(--ink-70);padding:9px 13px;border-radius:10px;transition:background .18s,color .18s}
+  .nav-links a:hover{background:var(--soft);color:var(--ink)}
+  .nav-tel{
+    display:inline-flex;align-items:center;gap:7px;height:44px;padding:0 18px;
+    border-radius:var(--pill);background:var(--blue);color:#fff;font-weight:700;font-size:15px;
+    box-shadow:0 6px 18px rgba(51,102,255,.26);transition:background .18s,transform .18s;white-space:nowrap;
   }
-  .brand .mark::after{
-    content:"";position:absolute;inset:8px;border-radius:50%;
-    border:2px solid #fff;border-right-color:transparent;border-bottom-color:transparent;
-    transform:rotate(-45deg);
-  }
-  .brand-name{font-weight:700;font-size:17px;letter-spacing:-0.02em;color:var(--ink)}
-  .brand-sub{display:block;font-size:11px;color:var(--muted);font-weight:500;letter-spacing:.06em;margin-top:-2px}
-  .nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0}
-  .nav ul a{font-size:14.5px;color:#3C4A48;font-weight:500}
-  .nav .tel{font-weight:700;color:var(--teal);font-size:14.5px;white-space:nowrap}
-  @media (max-width:860px){
-    .nav ul{display:none}
-    .nav{height:62px}
+  .nav-tel:hover{background:var(--blue-700);transform:translateY(-1px)}
+  .nav-tel svg{width:16px;height:16px;flex:0 0 auto}
+  @media (max-width:1000px){.nav-links{display:none}}
+  @media (max-width:420px){
+    .brand-sub{display:none}
+    .nav-tel{padding:0 14px;font-size:14px}
   }
 
-  /* hero */
-  .hero{
-    background:
-      radial-gradient(900px 420px at 82% -10%, #E3F0ED 0%, rgba(227,240,237,0) 62%),
-      linear-gradient(180deg,#FBFAF7 0%, #F7F4EE 100%);
-    border-bottom:1px solid var(--line);
-  }
-  .hero-inner{padding:72px 0 64px}
-  .hero .eyebrow,.hero h1,.hero p{max-width:760px}
-  .hero h1{font-size:42px;font-weight:700;line-height:1.32}
-  .hero h1 em{font-style:normal;color:var(--teal);border-bottom:6px solid rgba(253,95,82,.22)}
-  .hero p{margin:20px 0 0;font-size:18px;color:#42524F;max-width:640px}
-  .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+  /* ---------- buttons ---------- */
   .btn{
-    display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;
-    font-weight:700;font-size:15.5px;border:1px solid transparent;transition:.15s;
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    height:54px;padding:0 26px;border-radius:var(--pill);border:1px solid transparent;
+    font-weight:700;font-size:16px;letter-spacing:-0.02em;cursor:pointer;
+    transition:background .2s ease,color .2s ease,border-color .2s ease,transform .2s ease,box-shadow .2s ease;
+    white-space:nowrap;
   }
-  .btn:hover{text-decoration:none;transform:translateY(-1px)}
-  .btn-primary{background:var(--teal);color:#fff}
-  .btn-primary:hover{background:var(--teal-deep)}
-  .btn-ghost{background:#fff;color:var(--teal);border-color:#CBDCD9}
-  .stats{
-    display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:48px;
-    border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(255,255,255,.55);
+  .btn svg{width:18px;height:18px;flex:0 0 auto}
+  .btn-primary{background:var(--blue);color:#fff;box-shadow:0 10px 28px rgba(51,102,255,.30)}
+  .btn-primary:hover{background:var(--blue-700);transform:translateY(-2px);box-shadow:0 14px 32px rgba(51,102,255,.34)}
+  .btn-on-dark{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.20)}
+  .btn-on-dark:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+  .btn-light{background:#fff;color:var(--ink);border-color:var(--line)}
+  .btn-light:hover{border-color:#D7DAE0;transform:translateY(-2px)}
+  .btn-dark{background:var(--ink);color:#fff}
+  .btn-dark:hover{background:#000;transform:translateY(-2px)}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:
+      radial-gradient(900px 520px at 12% -12%, rgba(51,102,255,.50) 0%, rgba(51,102,255,0) 62%),
+      radial-gradient(760px 460px at 88% 6%, rgba(51,102,255,.22) 0%, rgba(51,102,255,0) 66%),
+      linear-gradient(180deg,#0B0C10 0%, #12141B 58%, #0D0E12 100%);
   }
-  .stat{padding:20px 22px;border-right:1px solid var(--line)}
-  .stat:last-child{border-right:none}
-  .stat b{display:block;font-size:22px;font-weight:700;color:var(--teal-deep);letter-spacing:-0.02em}
-  .stat span{font-size:13px;color:var(--muted);line-height:1.5;display:block;margin-top:4px}
+  .hero::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:
+      linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px);
+    background-size:64px 64px;
+    -webkit-mask-image:radial-gradient(700px 420px at 62% 12%, #000 0%, transparent 78%);
+    mask-image:radial-gradient(700px 420px at 62% 12%, #000 0%, transparent 78%);
+    opacity:.7;
+  }
+  .hero-inner{position:relative;padding:104px 0 96px;text-align:center}
+  .hero-chip{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:9px 16px;border-radius:var(--pill);
+    border:1px solid rgba(150,175,255,.34);
+    background:rgba(51,102,255,.14);
+    color:#B9CAFF;font-size:13.5px;font-weight:600;letter-spacing:-0.01em;
+  }
+  .hero-chip .dot{width:6px;height:6px;border-radius:50%;background:#7C9BFF;box-shadow:0 0 0 4px rgba(124,155,255,.18)}
+  .hero h1{margin:28px auto 0;font-size:clamp(32px,5.4vw,62px);line-height:1.24;letter-spacing:-0.045em;max-width:900px}
+  .hero h1 .hl{
+    background:linear-gradient(96deg,#9FB6FF 0%,#D6E0FF 55%,#9FB6FF 100%);
+    -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;
+  }
+  .hero-lead{margin:24px auto 0;max-width:660px;color:#A8AEBC;font-size:clamp(15.5px,1.6vw,18px);line-height:1.75}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:38px}
+  .hero-stats{
+    display:grid;grid-template-columns:repeat(4,1fr);
+    margin-top:72px;border:1px solid rgba(255,255,255,.10);border-radius:var(--r-lg);
+    background:rgba(255,255,255,.04);overflow:hidden;text-align:left;
+  }
+  .hero-stats div{padding:24px 26px;border-left:1px solid rgba(255,255,255,.08)}
+  .hero-stats div:first-child{border-left:0}
+  .hero-stats b{display:block;font-size:24px;font-weight:700;letter-spacing:-0.03em;color:#fff;line-height:1.2}
+  .hero-stats span{display:block;margin-top:6px;font-size:13px;line-height:1.55;color:#9BA2B0}
   @media (max-width:860px){
-    .hero-inner{padding:52px 0 46px}
-    .hero h1{font-size:31px}
-    .hero p{font-size:16.5px}
-    .stats{grid-template-columns:repeat(2,1fr)}
-    .stat{border-bottom:1px solid var(--line)}
-    .stat:nth-child(2n){border-right:none}
+    .hero-inner{padding:72px 0 72px}
+    .hero-stats{grid-template-columns:repeat(2,1fr);margin-top:52px}
+    .hero-stats div:nth-child(odd){border-left:0}
+    .hero-stats div:nth-child(n+3){border-top:1px solid rgba(255,255,255,.08)}
+    .hero-stats b{font-size:21px}
   }
 
-  /* sections */
-  section{padding:76px 0}
-  section:nth-of-type(even){background:#fff}
-  .sec-head{max-width:720px;margin-bottom:40px}
-  .sec-head p{margin:14px 0 0;color:var(--muted)}
+  /* ---------- section shell ---------- */
+  section{padding:clamp(64px,8vw,112px) 0}
+  .section-soft{background:var(--soft)}
+  .eyebrow{font-size:15px;font-weight:700;color:var(--blue);letter-spacing:-0.01em;margin:0 0 14px}
+  .sec-head{max-width:800px}
+  .sec-head h2{font-size:clamp(26px,3.6vw,44px);letter-spacing:-0.045em;line-height:1.26}
+  .sec-head .lead{margin-top:18px;color:var(--muted);font-size:clamp(15.5px,1.5vw,17.5px);line-height:1.75;max-width:700px}
 
-  /* about */
-  .about-grid{display:grid;grid-template-columns:1.25fr .95fr;gap:44px;align-items:start}
-  .about-grid p{margin:0 0 16px}
-  .who-card{
-    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
-    padding:26px 26px 22px;box-shadow:0 1px 2px rgba(16,60,56,.04);
-  }
-  .who-card h3{font-size:16px;margin-bottom:14px;color:var(--teal-deep)}
-  .who-row{display:flex;gap:14px;padding:12px 0;border-top:1px solid #EEF1EF}
-  .who-row:first-of-type{border-top:none;padding-top:0}
-  .who-row dt{flex:0 0 74px;font-size:13px;color:var(--muted);font-weight:600}
-  .who-row dd{margin:0;font-size:14.5px;line-height:1.6}
-  .who-row dd small{display:block;color:#5C6B69;font-size:12.5px;line-height:1.5;margin-top:2px}
-  @media (max-width:860px){.about-grid{grid-template-columns:1fr;gap:28px}}
+  /* ---------- about ---------- */
+  .pain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
+  .pain{background:var(--soft);border-radius:var(--r-lg);padding:30px 28px 32px;transition:transform .25s ease,background .25s ease}
+  .pain:hover{transform:translateY(-3px);background:#F3F5F8}
+  .pain .ico{width:40px;height:40px;margin-bottom:26px;color:var(--ink)}
+  .pain h3{font-size:16.5px;line-height:1.5;letter-spacing:-0.03em}
+  .pain p{margin-top:8px;color:var(--muted);font-size:14.5px;line-height:1.65}
+  @media (max-width:860px){.pain-grid{grid-template-columns:1fr}}
 
-  /* history */
-  .years{list-style:none;margin:0;padding:0;border-left:2px solid #D8E5E2}
-  .years li{position:relative;padding:0 0 26px 26px}
-  .years li:last-child{padding-bottom:0}
-  .years li::before{
-    content:"";position:absolute;left:-7px;top:8px;width:12px;height:12px;border-radius:50%;
-    background:#fff;border:2px solid var(--teal);
+  .banner{
+    position:relative;overflow:hidden;margin-top:16px;
+    background:linear-gradient(100deg,#101115 0%,#141724 52%,#1B2E63 100%);
+    border-radius:var(--r-lg);padding:clamp(30px,4vw,48px) clamp(26px,4vw,52px);color:#fff;
   }
-  .years li.hl::before{background:var(--coral);border-color:var(--coral)}
-  .years .yr{font-weight:700;font-size:14px;color:var(--teal);letter-spacing:.02em}
-  .years .txt{display:block;margin-top:2px;font-size:16px}
-  .years .txt small{display:block;color:var(--muted);font-size:13.5px;margin-top:3px}
-  .note{
-    margin-top:28px;padding:14px 18px;background:var(--teal-soft);border-radius:10px;
-    font-size:13.5px;color:#28514D;line-height:1.65;
+  .banner::after{
+    content:"";position:absolute;right:-14%;top:-40%;width:60%;height:200%;
+    background:radial-gradient(closest-side, rgba(51,102,255,.55), rgba(51,102,255,0) 72%);
+    pointer-events:none;
+  }
+  .banner h3{position:relative;font-size:clamp(19px,2.3vw,27px);line-height:1.45;letter-spacing:-0.035em;max-width:640px}
+  .banner h3 em{font-style:normal;color:#9FB6FF}
+  .banner p{position:relative;margin-top:12px;color:#A9B0BF;font-size:14.5px;max-width:560px}
+
+  .about-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(28px,4vw,56px);align-items:start;margin-top:clamp(44px,5vw,64px)}
+  .about-copy p{color:var(--ink-70);font-size:16.5px;line-height:1.8}
+  .about-copy p+p{margin-top:18px}
+  .about-copy strong{font-weight:700;color:var(--ink);box-shadow:inset 0 -0.62em 0 var(--blue-050)}
+  .privacy-note{
+    margin-top:26px;display:flex;gap:12px;padding:18px 20px;border-radius:var(--r-md);
+    background:var(--blue-050);color:#2C3B6B;font-size:13.5px;line-height:1.7;
+  }
+  .privacy-note svg{width:18px;height:18px;flex:0 0 auto;margin-top:2px;color:var(--blue)}
+  .info-card{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:10px 26px;box-shadow:0 10px 30px rgba(16,24,40,.04)}
+  .info-card .card-title{font-size:12.5px;font-weight:700;letter-spacing:.1em;color:var(--muted-2);padding:18px 0 14px}
+  .info-row{display:grid;grid-template-columns:88px 1fr;gap:14px;padding:15px 0;border-top:1px solid var(--line)}
+  .info-row:first-of-type{border-top:1px solid var(--line)}
+  .info-row dt{font-size:13px;font-weight:600;color:var(--muted);padding-top:2px}
+  .info-row dd{margin:0;font-size:14.5px;line-height:1.6;letter-spacing:-0.02em}
+  .info-row dd small{display:block;color:var(--muted);font-size:12.5px;line-height:1.55;margin-top:3px}
+  .info-row dd a{color:var(--blue);font-weight:600}
+  @media (max-width:900px){.about-grid{grid-template-columns:1fr}}
+
+  /* ---------- tabs ---------- */
+  .tabs{
+    display:flex;gap:4px;padding:6px;background:#F0F2F5;border-radius:var(--pill);
+    width:fit-content;max-width:100%;margin-top:36px;
+  }
+  .tab{
+    border:0;background:transparent;color:#5B616D;font-weight:600;font-size:15.5px;letter-spacing:-0.02em;
+    padding:12px 22px;border-radius:var(--pill);cursor:pointer;transition:background .2s,color .2s,box-shadow .2s;white-space:nowrap;
+  }
+  .tab:hover{color:var(--ink)}
+  .tab[aria-selected="true"]{background:#fff;color:var(--ink);box-shadow:0 2px 10px rgba(16,24,40,.10)}
+  @media (max-width:760px){
+    .tabs{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+    .tabs::-webkit-scrollbar{display:none}
   }
 
-  /* process */
-  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .panel{display:none}
+  .panel.is-active{display:block;animation:fade .35s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+  .area-card{
+    margin-top:20px;background:#fff;border:1px solid var(--line);border-radius:var(--r-xl);
+    padding:clamp(26px,4vw,44px);display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,48px);
+    box-shadow:0 16px 44px rgba(16,24,40,.05);
+  }
+  .area-main .tag{
+    display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:var(--blue);
+    background:var(--blue-050);border-radius:6px;padding:5px 9px;letter-spacing:-0.01em;
+  }
+  .area-main h3{margin-top:16px;font-size:clamp(19px,2.2vw,25px);line-height:1.42;letter-spacing:-0.04em}
+  .area-main>p{margin-top:12px;color:var(--muted);font-size:15px;line-height:1.75}
+  .checks{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:11px}
+  .checks li{display:flex;gap:10px;font-size:15px;color:var(--ink-70);line-height:1.6}
+  .checks svg{width:19px;height:19px;flex:0 0 auto;margin-top:3px;color:var(--blue)}
+  .area-side{display:grid;gap:12px;align-content:start}
+  .mini{border-radius:var(--r-md);background:var(--soft);padding:20px 20px 22px}
+  .mini .mini-ico{width:34px;height:34px;color:var(--blue);margin-bottom:14px}
+  .mini .k{font-size:11.5px;font-weight:700;letter-spacing:.1em;color:var(--muted-2)}
+  .mini h4{margin-top:6px;font-size:15.5px;line-height:1.45;letter-spacing:-0.03em}
+  .mini p{margin-top:6px;font-size:13.5px;color:var(--muted);line-height:1.6}
+  @media (max-width:900px){.area-card{grid-template-columns:1fr}}
+
+  /* ---------- steps ---------- */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
   .step{
-    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
-    padding:26px 24px;position:relative;
+    background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:18px 18px 26px;
+    display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease;
   }
-  .step .num{
-    display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;
-    border-radius:9px;background:var(--teal-soft);color:var(--teal-deep);font-weight:700;font-size:14px;
+  .step:hover{transform:translateY(-4px);box-shadow:0 18px 44px rgba(16,24,40,.08)}
+  .step-media{
+    height:170px;border-radius:var(--r-md);display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(140deg,#EEF2FF 0%,#F7F9FF 60%,#EDF1FF 100%);position:relative;overflow:hidden;
   }
-  .step h3{font-size:18px;margin:14px 0 4px}
-  .step .time{font-size:12.5px;color:var(--coral);font-weight:700;letter-spacing:.02em}
-  .step p{margin:10px 0 0;font-size:14.5px;color:#45534F;line-height:1.7}
+  .step-media::after{
+    content:"";position:absolute;inset:auto -30% -60% auto;width:70%;height:120%;
+    background:radial-gradient(closest-side,rgba(51,102,255,.16),transparent 70%);
+  }
+  .step-media svg{width:96px;height:96px;position:relative}
+  .step-body{padding:22px 8px 0}
+  .step-no{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;color:var(--blue);letter-spacing:.02em}
+  .step-body h3{margin-top:10px;font-size:18.5px;line-height:1.4;letter-spacing:-0.035em}
+  .step-body .step-time{margin-top:6px;font-size:13px;font-weight:600;color:var(--muted-2)}
+  .step-body p{margin-top:12px;font-size:14.5px;color:var(--muted);line-height:1.7}
+  .step-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding:16px 8px 0}
+  .chip{font-size:12px;font-weight:600;color:#4B5261;background:#F2F4F7;border-radius:6px;padding:5px 9px;letter-spacing:-0.01em}
   .principle{
-    margin-top:26px;padding:20px 24px;border:1px dashed #C9DDD9;border-radius:var(--radius);
-    font-size:14.5px;color:#3A514D;
+    margin-top:20px;display:flex;gap:14px;align-items:flex-start;
+    background:#fff;border:1px dashed var(--blue-200);border-radius:var(--r-md);padding:22px 24px;
   }
-  @media (max-width:860px){.steps{grid-template-columns:1fr}}
+  .principle svg{width:20px;height:20px;flex:0 0 auto;color:var(--blue);margin-top:2px}
+  .principle p{font-size:14.5px;color:var(--ink-70);line-height:1.75}
+  .principle strong{color:var(--ink)}
+  @media (max-width:900px){.steps{grid-template-columns:1fr}}
 
-  /* timeline */
-  .tl{list-style:none;margin:0;padding:0}
-  .tl li{
-    display:grid;grid-template-columns:132px 1fr;gap:22px;
-    padding:18px 0;border-top:1px solid var(--line);
-  }
-  .tl li:first-child{border-top:none}
-  .tl .date{font-size:13.5px;font-weight:700;color:var(--teal-deep);letter-spacing:.01em;padding-top:2px}
-  .tl .body h3{font-size:16.5px;margin:0 0 4px}
-  .tl .body p{margin:0;font-size:14.5px;color:#4B5956;line-height:1.7}
-  .tl .tag{
-    display:inline-block;font-size:11.5px;font-weight:700;color:#8A3B33;background:#FDEBE9;
-    border-radius:5px;padding:2px 7px;margin-left:7px;vertical-align:1px;
-  }
-  .tl .tag.joint{color:#2C5450;background:var(--teal-soft)}
-  @media (max-width:720px){
-    .tl li{grid-template-columns:1fr;gap:4px}
-  }
+  /* ---------- timeline ---------- */
+  .timeline{list-style:none;margin:40px 0 0;padding:0;border-top:1px solid var(--line)}
+  .timeline li{display:grid;grid-template-columns:150px 1fr;gap:24px;padding:22px 0;border-bottom:1px solid var(--line)}
+  .timeline .when{font-size:14px;font-weight:700;color:var(--blue);letter-spacing:-0.01em;padding-top:2px}
+  .timeline .what h3{font-size:16.5px;line-height:1.5;letter-spacing:-0.03em}
+  .timeline .what p{margin-top:6px;font-size:14px;color:var(--muted);line-height:1.7}
+  .timeline .what p small{display:block;font-size:13px;color:var(--muted-2);margin-top:2px}
+  .tagline{display:inline-block;font-size:11.5px;font-weight:700;border-radius:5px;padding:2px 7px;margin-left:8px;vertical-align:2px;letter-spacing:-0.01em}
+  .tagline.now{background:var(--blue);color:#fff}
+  .tagline.joint{background:var(--blue-050);color:#2C3B6B}
+  @media (max-width:720px){.timeline li{grid-template-columns:1fr;gap:6px}}
 
-  /* press */
-  .press{display:grid;grid-template-columns:1fr;gap:18px;max-width:840px}
+  /* ---------- activity cards ---------- */
+  .acts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:40px}
+  .act{
+    background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:26px 24px;
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  }
+  .act:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(16,24,40,.07);border-color:#E0E3E9}
+  .act .date{font-size:12.5px;font-weight:700;color:var(--blue);letter-spacing:0.01em}
+  .act h3{margin-top:10px;font-size:16.5px;line-height:1.5;letter-spacing:-0.03em}
+  .act p{margin-top:8px;font-size:14px;color:var(--muted);line-height:1.7}
+  .act .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+  @media (max-width:820px){.acts{grid-template-columns:1fr}}
+
+  /* ---------- press ---------- */
   .press-card{
-    display:block;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
-    padding:22px 22px 20px;transition:.15s;color:inherit;
+    display:block;margin-top:36px;background:#fff;border:1px solid var(--line);border-radius:var(--r-xl);padding:clamp(26px,3.6vw,40px);
+    transition:border-color .2s ease,box-shadow .2s ease,transform .2s ease;
   }
-  .press-card:hover{border-color:#BCD6D2;box-shadow:0 4px 14px rgba(16,60,56,.07);text-decoration:none;transform:translateY(-2px)}
-  .press-card .src{font-size:12.5px;font-weight:700;color:var(--teal);letter-spacing:.02em}
-  .press-card .dt{font-size:12.5px;color:var(--muted);margin-left:8px;font-weight:500}
-  .press-card h3{font-size:16px;margin:8px 0 8px;line-height:1.5}
-  .press-card p{margin:0;font-size:13.5px;color:#54615E;line-height:1.65}
-  .press-card .go{display:inline-block;margin-top:12px;font-size:13px;font-weight:700;color:var(--teal)}
+  .press-card:hover{border-color:var(--blue-200);box-shadow:0 18px 44px rgba(51,102,255,.10);transform:translateY(-3px)}
+  .press-card .src{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:13px;font-weight:700;color:var(--blue)}
+  .press-card .src span{font-weight:500;color:var(--muted-2)}
+  .press-card h3{margin-top:14px;font-size:clamp(18px,2vw,22px);line-height:1.45;letter-spacing:-0.035em}
+  .press-card p{margin-top:12px;color:var(--muted);font-size:14.5px;line-height:1.75;max-width:760px}
+  .press-card .go{display:inline-flex;align-items:center;gap:6px;margin-top:20px;font-size:14px;font-weight:700;color:var(--ink)}
+  .press-card .go svg{width:16px;height:16px}
 
-  /* contact */
-  section.contact{background:var(--teal-deep);color:#EAF3F1}
-  .contact .wrap{padding-top:70px;padding-bottom:70px}
-  .contact h2{color:#fff}
-  .contact .lead{color:#BFD6D3;max-width:640px}
-  .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:38px}
-  .contact-grid div{border-top:1px solid rgba(255,255,255,.22);padding-top:16px}
-  .contact-grid .k{font-size:12.5px;letter-spacing:.08em;color:#9FC3BF;font-weight:700}
-  .contact-grid .v{font-size:16px;margin-top:6px;line-height:1.6;color:#fff}
-  .contact-grid .v a{color:#fff;border-bottom:1px solid rgba(255,255,255,.4)}
-  .contact-grid .v small{display:block;color:#A9C7C3;font-size:13px;font-weight:400;margin-top:2px}
-  @media (max-width:860px){.contact-grid{grid-template-columns:1fr;gap:18px}}
+  /* ---------- faq ---------- */
+  .faq-tabs{display:flex;gap:26px;border-bottom:1px solid var(--line);margin-top:32px;overflow-x:auto;scrollbar-width:none}
+  .faq-tabs::-webkit-scrollbar{display:none}
+  .faq-tab{
+    border:0;background:none;padding:0 0 16px;font-size:16px;font-weight:600;color:var(--muted);cursor:pointer;
+    border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap;transition:color .2s,border-color .2s;
+  }
+  .faq-tab:hover{color:var(--ink)}
+  .faq-tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--ink)}
+  .faq-list{margin-top:8px}
+  .faq-item{border-bottom:1px solid var(--line)}
+  .faq-q{
+    width:100%;display:flex;align-items:center;justify-content:space-between;gap:20px;
+    background:none;border:0;padding:26px 2px;text-align:left;cursor:pointer;
+    font-size:clamp(15.5px,1.7vw,18px);font-weight:600;letter-spacing:-0.03em;line-height:1.5;
+  }
+  .faq-q .pm{position:relative;width:20px;height:20px;flex:0 0 auto}
+  .faq-q .pm::before,.faq-q .pm::after{
+    content:"";position:absolute;left:50%;top:50%;background:var(--muted-2);border-radius:2px;
+    transform:translate(-50%,-50%);transition:transform .25s ease,background .25s ease;
+  }
+  .faq-q .pm::before{width:14px;height:1.6px}
+  .faq-q .pm::after{width:1.6px;height:14px}
+  .faq-item.open .faq-q .pm::after{transform:translate(-50%,-50%) rotate(90deg);opacity:0}
+  .faq-item.open .faq-q .pm::before{background:var(--blue)}
+  .faq-item.open .faq-q{color:var(--blue)}
+  .faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s cubic-bezier(.25,.8,.25,1)}
+  .faq-item.open .faq-a{grid-template-rows:1fr}
+  .faq-a>div{overflow:hidden}
+  .faq-a p{padding:0 2px 26px;font-size:15px;color:var(--muted);line-height:1.8;max-width:820px}
+  .faq-a ul{margin:0 0 26px;padding-left:18px;color:var(--muted);font-size:15px;line-height:1.8}
+  .contact-bar{
+    display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:40px;
+    background:var(--soft);border-radius:var(--r-md);padding:20px 24px;font-size:14.5px;color:var(--muted);
+  }
+  .contact-bar strong{color:var(--ink);font-weight:700;margin-right:6px}
+  .contact-bar a{color:var(--ink);font-weight:600;border-bottom:1px solid #D6D9DF}
+  .contact-bar a:hover{color:var(--blue);border-color:var(--blue-200)}
 
-  footer{background:#093E3B;color:#8FB3AF;font-size:12.5px;padding:26px 0;line-height:1.8}
-  footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
-  footer a{color:#BFD6D3}
+  /* ---------- final cta ---------- */
+  .final{
+    position:relative;overflow:hidden;color:#fff;
+    background:
+      radial-gradient(720px 420px at 80% 0%, rgba(51,102,255,.42), transparent 62%),
+      radial-gradient(600px 380px at 8% 100%, rgba(51,102,255,.22), transparent 66%),
+      #0C0D11;
+  }
+  .final-inner{padding:clamp(64px,8vw,104px) 0;text-align:center;position:relative}
+  .final h2{font-size:clamp(26px,3.6vw,42px);line-height:1.32;letter-spacing:-0.045em;max-width:760px;margin:0 auto}
+  .final p{margin:18px auto 0;color:#A8AEBC;font-size:16px;line-height:1.75;max-width:600px}
+  .final .hero-cta{margin-top:34px}
+  .final .tiny{margin-top:26px;font-size:13px;color:#767C8A}
+
+  /* ---------- footer ---------- */
+  .site-footer{background:#fff;border-top:1px solid var(--line);padding:44px 0 40px;font-size:13px;color:var(--muted)}
+  .footer-top{display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center;justify-content:space-between;padding-bottom:24px;border-bottom:1px solid var(--line)}
+  .footer-links{display:flex;flex-wrap:wrap;gap:22px;font-weight:600;color:var(--ink-70)}
+  .footer-links a:hover{color:var(--blue)}
+  .footer-meta{margin-top:22px;display:grid;gap:6px;line-height:1.7}
+  .footer-meta a{font-weight:600;color:var(--ink-org,#3C3F46)}
+  .footer-meta a:hover{color:var(--blue)}
+  .copyright{margin-top:20px;color:var(--muted-2);font-size:12.5px}
+
+  /* ---------- floating cta ---------- */
+  .fbar{
+    position:fixed;left:50%;bottom:20px;z-index:60;
+    transform:translate(-50%,20px);opacity:0;pointer-events:none;
+    width:calc(100% - 32px);max-width:780px;
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+    padding:12px 12px 12px 26px;border-radius:var(--pill);
+    background:rgba(18,19,23,.94);
+    -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+    border:1px solid rgba(255,255,255,.10);
+    box-shadow:0 18px 50px rgba(8,10,20,.35);
+    transition:opacity .3s ease,transform .3s ease;
+  }
+  .fbar.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+  .fbar-text{color:#fff;line-height:1.35;min-width:0}
+  .fbar-text .k{display:block;font-size:11.5px;letter-spacing:.08em;color:#8E96A8;font-weight:700}
+  .fbar-text .v{display:block;font-size:16px;font-weight:700;letter-spacing:-0.02em;margin-top:2px}
+  .fbar-actions{display:flex;gap:8px;flex:0 0 auto}
+  .fbar .btn{height:46px;padding:0 20px;font-size:14.5px}
+  .fbar .btn-on-dark{background:rgba(255,255,255,.10)}
+  @media (max-width:680px){
+    .fbar{border-radius:20px;padding:12px;gap:8px;bottom:12px}
+    .fbar-text{display:none}
+    .fbar-actions{width:100%}
+    .fbar .btn{flex:1;padding:0 12px;font-size:14px}
+  }
+
+  /* ---------- motion ---------- */
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .reveal{opacity:1;transform:none;transition:none}
+    .panel.is-active{animation:none}
+  }
+  [id]{scroll-margin-top:88px}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">본문으로 바로가기</a>
 
-<header>
+<header class="site-header" id="top">
   <div class="wrap nav">
-    <a class="brand" href="#top">
-      <span class="mark" aria-hidden="true"></span>
+    <a class="brand" href="#top" aria-label="동산 간호봉사단 홈">
+      <svg class="mark" viewBox="0 0 64 64" aria-hidden="true">
+        <defs>
+          <linearGradient id="mk" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#4E7BFF"/><stop offset="1" stop-color="#2A55D6"/>
+          </linearGradient>
+        </defs>
+        <rect width="64" height="64" rx="16" fill="url(#mk)"/>
+        <path d="M32 48.6c-.9 0-1.8-.34-2.45-.97L19.1 36.9c-3.8-3.66-4-9.5-.44-13.06 3.4-3.4 8.96-3.26 12.27.49l1.07 1.2 1.07-1.2c3.31-3.75 8.87-3.89 12.27-.49 3.56 3.56 3.36 9.4-.44 13.06L34.45 47.63c-.65.63-1.55.97-2.45.97z" fill="#fff" opacity=".96"/>
+        <polyline points="23.5,31.6 28.4,31.6 30.6,27.3 33.4,36.4 35.6,31.6 40.5,31.6" fill="none" stroke="#3366FF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
       <span>
         <span class="brand-name">동산 간호봉사단</span>
         <span class="brand-sub">DONGSAN NURSING VOLUNTEERS</span>
       </span>
     </a>
     <nav aria-label="주요 메뉴">
-      <ul>
+      <ul class="nav-links">
         <li><a href="#about">소개</a></li>
-        <li><a href="#history">연혁</a></li>
+        <li><a href="#areas">활동 영역</a></li>
         <li><a href="#process">진행 방식</a></li>
+        <li><a href="#history">연혁</a></li>
         <li><a href="#activities">활동 이력</a></li>
-        <li><a href="#press">보도</a></li>
+        <li><a href="#faq">FAQ</a></li>
       </ul>
     </nav>
-    <a class="tel" href="tel:01073212949">010-7321-2949</a>
+    <a class="nav-tel" href="tel:0319772332">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+      031-977-2332
+    </a>
   </div>
 </header>
 
-<main id="top">
+<main id="main">
 
+  <!-- HERO -->
   <div class="hero">
     <div class="wrap hero-inner">
-      <p class="eyebrow">고양시자원봉사센터 2026 시민참여 봉사활동 지원사업 선정</p>
-      <h1>간호사가 먼저 찾아갑니다,<br /><em>건강이 필요한 곳</em>으로.</h1>
-      <p>
+      <p class="hero-chip"><span class="dot"></span>2026 고양시자원봉사센터 시민참여 봉사활동 지원사업 선정</p>
+      <h1>간호사가 먼저 찾아갑니다,<br /><span class="hl">건강이 필요한 곳</span>으로.</h1>
+      <p class="hero-lead">
         동산 간호봉사단은 간호사를 중심으로 지역 어르신의 가정을 방문해
         혈압·혈당 같은 기초 건강과 복약 상태를 확인하고, 건강상담을 통해
         필요한 의료·복지·돌봄으로 연결하는 자원봉사단입니다.
       </p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="tel:01073212949">협업·참여 문의 010-7321-2949</a>
-        <a class="btn btn-ghost" href="#activities">활동 이력 보기</a>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="tel:0319772332">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          031-977-2332 전화하기
+        </a>
+        <a class="btn btn-on-dark" href="#activities">활동 이력 보기</a>
       </div>
 
-      <div class="stats">
-        <div class="stat"><b>월 1회</b><span>협력 기관과 함께하는<br />정기 가정 방문</span></div>
-        <div class="stat"><b>4개 기관</b><span>문촌9복지관·창릉동·<br />대화노인종합복지관 협업</span></div>
-        <div class="stat"><b>30년</b><span>단장 간호 경력<br />(수간호사 출신)</span></div>
-        <div class="stat"><b>10명 · 40명</b><span>2026 사업 봉사자·대상자<br />(계획 기준)</span></div>
+      <div class="hero-stats">
+        <div><b>월 1회</b><span>협력 기관과 함께하는<br />정기 가정 방문</span></div>
+        <div><b>4개 기관</b><span>문촌9복지관·창릉동·<br />대화노인종합복지관 협업</span></div>
+        <div><b>30년</b><span>단장 간호 경력<br />(수간호사 출신)</span></div>
+        <div><b>10명 · 40명</b><span>2026 사업 봉사자·대상자<br />(계획 기준)</span></div>
       </div>
     </div>
   </div>
 
+  <!-- ABOUT -->
   <section id="about">
     <div class="wrap">
-      <div class="sec-head">
+      <div class="sec-head reveal">
         <p class="eyebrow">단체 소개</p>
-        <h2>병원 문턱이 높은 어르신 곁으로<br />간호의 시선이 먼저 갑니다.</h2>
+        <h2>병원 문턱이 높은 어르신 곁으로<br />간호의 시선이 먼저 갑니다</h2>
         <p class="lead">
           거동이 불편하거나 의료기관 이용이 어려운 어르신은 몸의 변화를 말로 꺼내기 어렵습니다.
           동산 간호봉사단은 그 집을 직접 찾아가 측정하고, 듣고, 기록하고, 필요한 곳으로 이어 줍니다.
         </p>
       </div>
 
+      <div class="pain-grid">
+        <article class="pain reveal">
+          <svg class="ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="20" cy="13" r="6"/><path d="M8 34c0-6.1 5.4-10 12-10s12 3.9 12 10"/>
+          </svg>
+          <h3>거동이 불편한 어르신</h3>
+          <p>병원까지 오가기 어려운 분의 집으로 직접 찾아갑니다.</p>
+        </article>
+        <article class="pain reveal">
+          <svg class="ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="6" y="14" width="28" height="14" rx="7" transform="rotate(-35 20 21)"/>
+            <path d="M15 22.5l10.5-7.3"/><path d="M18.5 25l10.5-7.3"/>
+          </svg>
+          <h3>약과 만성질환이 있는 어르신</h3>
+          <p>복용약과 혈압·혈당을 확인하고 복약지도를 합니다.</p>
+        </article>
+        <article class="pain reveal">
+          <svg class="ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 33s-13-7.4-13-16a6.8 6.8 0 0 1 13-2.6A6.8 6.8 0 0 1 33 17c0 8.6-13 16-13 16z"/>
+          </svg>
+          <h3>말없이 지나치는 사각지대</h3>
+          <p>낙상·영양·정서 위험을 살펴 공적 돌봄으로 연결합니다.</p>
+        </article>
+      </div>
+
+      <div class="banner reveal">
+        <h3>측정하고, 듣고, 기록하고 — <em>필요한 돌봄으로 연결합니다.</em></h3>
+        <p>한 번의 방문으로 끝내지 않고, 대상자별로 다음 방문에서 확인할 항목을 남깁니다.</p>
+      </div>
+
       <div class="about-grid">
-        <div>
+        <div class="about-copy reveal">
           <p>
             동산 간호봉사단은 수간호사 출신 <strong>조명숙 단장</strong>을 중심으로
             간호·의료 전문 인력과 지역 봉사자들이 함께하는 <strong>자원봉사단</strong>입니다.
@@ -292,246 +542,615 @@
             한 번 방문하고 끝내지 않습니다. 대상자별로 다음 방문에서 확인할 항목을 남기고,
             협력 기관과 운영일지로 공유해 <strong>변화를 이어서 보는 것</strong>을 원칙으로 합니다.
           </p>
-          <div class="note">
-            개인정보 보호를 위해 대상 어르신의 성명·연락처·질환·검사 결과는 대외 자료에 공개하지 않습니다.
-            활동은 기관 협업과 건수, 활동 내용 중심으로 안내합니다.
+          <div class="privacy-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+            <span>개인정보 보호를 위해 대상 어르신의 성명·연락처·질환·검사 결과는 대외 자료에 공개하지 않습니다. 활동은 기관 협업과 건수, 활동 내용 중심으로 안내합니다.</span>
           </div>
         </div>
 
-        <aside class="who-card">
-          <h3>단체 정보</h3>
+        <aside class="info-card reveal">
+          <p class="card-title">단체 정보</p>
           <dl style="margin:0">
-            <div class="who-row"><dt>단체</dt><dd>동산 간호봉사단</dd></div>
-            <div class="who-row"><dt>단장</dt><dd>조명숙<small>수간호사 출신 · 간호경력 30년</small></dd></div>
-            <div class="who-row"><dt>대표</dt><dd>김준현</dd></div>
-            <div class="who-row"><dt>활동 지역</dt><dd>고양특례시 일원<small>문촌9 · 창릉동 · 덕이동</small></dd></div>
-            <div class="who-row"><dt>소속 사업</dt><dd>2026 고양시자원봉사센터 시민참여 봉사활동 지원사업<small>「간호사와 함께하는 ‘약손’ 건강 돌봄」</small></dd></div>
-            <div class="who-row"><dt>참여 문의</dt><dd>010-7321-2949<small>yampar@gmail.com</small></dd></div>
+            <div class="info-row"><dt>단체</dt><dd>동산 간호봉사단</dd></div>
+            <div class="info-row"><dt>단장</dt><dd>조명숙<small>수간호사 출신 · 간호경력 30년</small></dd></div>
+            <div class="info-row"><dt>대표</dt><dd>김준현</dd></div>
+            <div class="info-row"><dt>활동 지역</dt><dd>고양특례시 일원<small>문촌9 · 창릉동 · 덕이동</small></dd></div>
+            <div class="info-row"><dt>소속 사업</dt><dd>2026 고양시자원봉사센터 시민참여 봉사활동 지원사업<small>「간호사와 함께하는 ‘약손’ 건강 돌봄」</small></dd></div>
+            <div class="info-row"><dt>참여 문의</dt><dd><a href="tel:0319772332">031-977-2332</a><small><a href="mailto:yampar@gmail.com">yampar@gmail.com</a></small></dd></div>
           </dl>
         </aside>
       </div>
     </div>
   </section>
 
-  <section id="history">
+  <!-- ACTIVITY AREAS (tabs) -->
+  <section id="areas" class="section-soft">
     <div class="wrap">
-      <div class="sec-head">
+      <div class="sec-head reveal">
+        <p class="eyebrow">활동 영역</p>
+        <h2>한 번의 방문에 담는 네 가지</h2>
+        <p class="lead">측정에서 상담, 연계, 기록까지. 방문 한 번에 이어서 진행합니다.</p>
+      </div>
+
+      <div class="tabs reveal" role="tablist" aria-label="활동 영역 선택">
+        <button class="tab" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="true" tabindex="0">기초 건강 체크</button>
+        <button class="tab" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" tabindex="-1">복약·건강 상담</button>
+        <button class="tab" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false" tabindex="-1">의료·복지 연계</button>
+        <button class="tab" role="tab" id="tab-4" aria-controls="panel-4" aria-selected="false" tabindex="-1">기록과 이어짐</button>
+      </div>
+
+      <div class="panel is-active" id="panel-1" role="tabpanel" aria-labelledby="tab-1" tabindex="0">
+        <div class="area-card">
+          <div class="area-main">
+            <span class="tag">방문 약 10분 · 모든 대상자</span>
+            <h3>혈압·맥박·산소포화도·혈당을 그 자리에서 확인합니다</h3>
+            <p>측정값은 그 자리에서 함께 확인하고, 기존 질환과 현재 복용 중인 약을 함께 정리합니다.</p>
+            <ul class="checks">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>혈압·맥박·산소포화도 측정</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>혈당 측정(가능한 경우)</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>기존 질환과 복용 중인 약 확인</li>
+            </ul>
+          </div>
+          <div class="area-side">
+            <div class="mini">
+              <svg class="mini-ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 27S5 20.5 5 13.4A5.9 5.9 0 0 1 16 11a5.9 5.9 0 0 1 11 2.4C27 20.5 16 27 16 27z"/><path d="M9 16h3l1.6-2.6 2 5 1.6-2.4h3.8"/></svg>
+              <p class="k">확인 항목</p>
+              <h4>바이탈 사인</h4>
+              <p>혈압·맥박·산소포화도를 측정해 그 자리에서 기록합니다.</p>
+            </div>
+            <div class="mini">
+              <svg class="mini-ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 6h6v4h-6z"/><path d="M10 10h12l2 16H8z"/><path d="M12.5 17h7"/><path d="M12.5 21h4"/></svg>
+              <p class="k">확인 항목</p>
+              <h4>복용약 정리</h4>
+              <p>어떤 약을 언제 먹는지 함께 확인합니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" id="panel-2" role="tabpanel" aria-labelledby="tab-2" tabindex="0">
+        <div class="area-card">
+          <div class="area-main">
+            <span class="tag">방문 약 10분 · 모든 대상자</span>
+            <h3>측정값을 함께 보며 1:1로 상담합니다</h3>
+            <p>정상 범위면 생활습관과 정서 상태를, 이상 수치면 고혈압·저혈압·당뇨 등의 위험과 치료 계획을 확인합니다.</p>
+            <ul class="checks">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>측정값 해석과 생활습관 안내</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>복약 시간·방법 지도</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>식사·수면·정서 상태 확인</li>
+            </ul>
+          </div>
+          <div class="area-side">
+            <div class="mini">
+              <svg class="mini-ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M27 19a3 3 0 0 1-3 3H11l-6 4V8a3 3 0 0 1 3-3h16a3 3 0 0 1 3 3z"/><path d="M12 12h9"/><path d="M12 16h6"/></svg>
+              <p class="k">상담 방식</p>
+              <h4>1:1 대화</h4>
+              <p>측정값을 어르신과 함께 보며 궁금한 점을 묻습니다.</p>
+            </div>
+            <div class="mini">
+              <svg class="mini-ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="11"/><path d="M16 10v6l4 2"/></svg>
+              <p class="k">확인 항목</p>
+              <h4>복약 시간</h4>
+              <p>약 먹는 시간과 빠뜨린 약이 없는지 확인합니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" id="panel-3" role="tabpanel" aria-labelledby="tab-3" tabindex="0">
+        <div class="area-card">
+          <div class="area-main">
+            <span class="tag">필요 시 10분 · 희망 대상자</span>
+            <h3>진료가 필요하면 병원으로, 돌봄이 필요하면 공적 서비스로</h3>
+            <p>상담에서 진료가 필요하다고 판단되면 진료과와 지역 병원을 안내하고, 돌봄이 필요하면 복지관·행정복지센터·보건소의 공적 돌봄 서비스로 연결합니다.</p>
+            <ul class="checks">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>진료과·지역 병원 안내</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>복지관·행정복지센터·보건소 연계</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>치매가족휴가제 등 돌봄 제도 안내</li>
+            </ul>
+          </div>
+          <div class="area-side">
+            <div class="mini">
+              <svg class="mini-ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 26V14l10-7 10 7v12"/><path d="M12 26v-7h8v7"/></svg>
+              <p class="k">연계 대상</p>
+              <h4>지역 병원·보건소</h4>
+              <p>진료가 필요한 경우 가까운 진료과와 기관을 안내합니다.</p>
+            </div>
+            <div class="mini">
+              <svg class="mini-ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="12" r="4"/><circle cx="22" cy="14" r="3"/><path d="M4 26c0-4 3-7 7-7s7 3 7 7"/><path d="M19 26c0-3 1.6-5 4-5s5 2 5 5"/></svg>
+              <p class="k">연계 대상</p>
+              <h4>복지관·행정복지센터</h4>
+              <p>돌봄이 필요한 경우 공적 서비스 담당자와 연결합니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" id="panel-4" role="tabpanel" aria-labelledby="tab-4" tabindex="0">
+        <div class="area-card">
+          <div class="area-main">
+            <span class="tag">방문 후 · 협력 기관 공유</span>
+            <h3>다음 방문에서 확인할 항목을 남깁니다</h3>
+            <p>대상자별 측정값, 복약 상태, 특이사항과 다음 방문 확인 항목을 운영일지로 남기고 협력 기관과 공유합니다. 낙상·영양·정서 위험은 다음 방문에서 우선 확인합니다.</p>
+            <ul class="checks">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>대상자별 운영일지 작성</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>협력 기관과 활동 내용 공유</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>위험 항목은 다음 방문 우선 확인</li>
+            </ul>
+          </div>
+          <div class="area-side">
+            <div class="mini">
+              <svg class="mini-ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="6" width="16" height="21" rx="2"/><path d="M12 12h8"/><path d="M12 17h8"/><path d="M12 22h5"/></svg>
+              <p class="k">기록</p>
+              <h4>운영일지</h4>
+              <p>측정값과 특이사항, 다음 확인 항목을 정리합니다.</p>
+            </div>
+            <div class="mini">
+              <svg class="mini-ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16h6l2-4 3 8 2-4h9"/><path d="M6 25h20"/></svg>
+              <p class="k">공유</p>
+              <h4>기관과 함께 보기</h4>
+              <p>변화를 이어서 볼 수 있도록 활동 내용을 공유합니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">진행 방식</p>
+        <h2>한 분당 20~30분,<br />세 단계로 봅니다</h2>
+        <p class="lead">측정값에 근거해 상담하고, 한 번의 방문으로 끝내지 않고 다음 방문에서 변화를 확인합니다.</p>
+      </div>
+
+      <div class="steps">
+        <article class="step reveal">
+          <div class="step-media">
+            <svg viewBox="0 0 96 96" fill="none" aria-hidden="true">
+              <rect x="26" y="16" width="44" height="64" rx="8" fill="#fff" stroke="#3366FF" stroke-width="2.6"/>
+              <rect x="38" y="11" width="20" height="10" rx="4" fill="#DCE4FF" stroke="#3366FF" stroke-width="2.2"/>
+              <path d="M34 40h28M34 50h28M34 60h14" stroke="#B9C8FF" stroke-width="2.6" stroke-linecap="round"/>
+              <circle cx="64" cy="60" r="9" fill="#3366FF"/>
+              <path d="M60 60.5l2.8 3 5-6" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="step-body">
+            <span class="step-no">STEP 1</span>
+            <h3>기본 건강 체크</h3>
+            <p class="step-time">약 10분</p>
+            <p>혈압·맥박·산소포화도·혈당(가능 시)을 측정하고, 기존 질환과 현재 복용 중인 약을 확인합니다.</p>
+          </div>
+          <div class="step-chips"><span class="chip">바이탈 측정</span><span class="chip">복용약 확인</span></div>
+        </article>
+
+        <article class="step reveal">
+          <div class="step-media">
+            <svg viewBox="0 0 96 96" fill="none" aria-hidden="true">
+              <path d="M18 22h44a8 8 0 0 1 8 8v22a8 8 0 0 1-8 8H38l-12 10V60h-8a8 8 0 0 1-8-8V30a8 8 0 0 1 8-8z" fill="#fff" stroke="#3366FF" stroke-width="2.6" stroke-linejoin="round"/>
+              <path d="M40 47s-11-6.2-11-12.2A5 5 0 0 1 40 32a5 5 0 0 1 11 2.8C51 40.8 40 47 40 47z" fill="#DCE4FF" stroke="#3366FF" stroke-width="2.2" stroke-linejoin="round"/>
+              <path d="M68 30h8a6 6 0 0 1 6 6v34a6 6 0 0 1-6 6H56" stroke="#B9C8FF" stroke-width="2.6" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="step-body">
+            <span class="step-no">STEP 2</span>
+            <h3>1:1 맞춤 건강 상담</h3>
+            <p class="step-time">약 10분</p>
+            <p>측정값을 함께 보며 상담합니다. 정상 범위면 생활습관과 정서 상태를, 이상 수치면 고혈압·저혈압·당뇨 등의 위험과 치료 계획을 확인합니다.</p>
+          </div>
+          <div class="step-chips"><span class="chip">측정값 상담</span><span class="chip">복약지도</span></div>
+        </article>
+
+        <article class="step reveal">
+          <div class="step-media">
+            <svg viewBox="0 0 96 96" fill="none" aria-hidden="true">
+              <path d="M20 74V50l16-10 16 10v24" fill="#fff" stroke="#3366FF" stroke-width="2.6" stroke-linejoin="round"/>
+              <path d="M36 74V62h12v12" stroke="#3366FF" stroke-width="2.6" stroke-linejoin="round"/>
+              <path d="M58 74h18" stroke="#B9C8FF" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M30 38c4-8 12-13 21-13 8 0 15 4 19 10" stroke="#3366FF" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="2 7"/>
+              <circle cx="70" cy="35" r="7" fill="#3366FF"/>
+              <path d="M67 35.5l2.2 2.4 4-4.6" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="step-body">
+            <span class="step-no">STEP 3</span>
+            <h3>필요 시 의료·복지 연계</h3>
+            <p class="step-time">필요 시 10분</p>
+            <p>진료가 필요하면 진료과와 지역 병원을 안내하고, 돌봄이 필요하면 복지관·행정복지센터·보건소의 공적 돌봄 서비스로 연결합니다.</p>
+          </div>
+          <div class="step-chips"><span class="chip">진료과 안내</span><span class="chip">공적 돌봄 연계</span></div>
+        </article>
+      </div>
+
+      <div class="principle reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg>
+        <p><strong>기록과 이어짐 —</strong> 대상자별 측정값, 복약 상태, 특이사항과 “다음 방문에서 확인할 항목”을 운영일지로 남기고 협력 기관과 공유합니다. 낙상·영양·정서 위험은 다음 방문에서 우선 확인합니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HISTORY -->
+  <section id="history" class="section-soft">
+    <div class="wrap">
+      <div class="sec-head reveal">
         <p class="eyebrow">인증·수상 및 주요 연혁</p>
         <h2>봉사 현장에서 쌓아 온 기록</h2>
       </div>
 
-      <ul class="years">
-        <li>
-          <span class="yr">2025. 03.</span>
-          <span class="txt">문촌9종합사회복지관 「우리동네 건강지킴이」 첫 방문간호 봉사
-            <small>건강팀·상담팀 2개 팀 운영, 바이탈 측정과 1차 상담</small></span>
+      <ul class="timeline">
+        <li class="reveal">
+          <span class="when">2025. 03.</span>
+          <div class="what">
+            <h3>문촌9종합사회복지관 「우리동네 건강지킴이」 첫 방문간호 봉사</h3>
+            <p>건강팀·상담팀 2개 팀 운영, 바이탈 측정과 1차 상담<small>2025. 03. 28. · 문촌9종합사회복지관</small></p>
+          </div>
         </li>
-        <li>
-          <span class="yr">2025. 05.</span>
-          <span class="txt">2025 고바시V 참가 신청<small>고양시자원봉사센터 주관 자원봉사 프로젝트</small></span>
+        <li class="reveal">
+          <span class="when">2025. 05.</span>
+          <div class="what">
+            <h3>2025 고바시V 참가 신청</h3>
+            <p>고양시자원봉사센터 주관 자원봉사 프로젝트</p>
+          </div>
         </li>
-        <li>
-          <span class="yr">2025</span>
-          <span class="txt"><strong>2025 고양특례시 통합자원봉사지원단</strong> 위촉 (고양시자원봉사센터)</span>
+        <li class="reveal">
+          <span class="when">2025</span>
+          <div class="what">
+            <h3>2025 고양특례시 통합자원봉사지원단 위촉</h3>
+            <p>고양시자원봉사센터 위촉</p>
+          </div>
         </li>
-        <li>
-          <span class="yr">2025</span>
-          <span class="txt"><strong>고바시 V 감사패</strong> 수상 — ‘고양의 시간을 바꾸는 자원봉사자’</span>
+        <li class="reveal">
+          <span class="when">2025</span>
+          <div class="what">
+            <h3>고바시 V 감사패 수상</h3>
+            <p>‘고양의 시간을 바꾸는 자원봉사자’</p>
+          </div>
         </li>
-        <li>
-          <span class="yr">2026</span>
-          <span class="txt">고양시자원봉사센터 <strong>2026 시민참여 봉사활동 지원사업</strong> 선정·수행
-            <small>사업명 「간호사와 함께하는 ‘약손’ 건강 돌봄」 · 봉사자 10명 · 대상자 40명</small></span>
+        <li class="reveal">
+          <span class="when">2026</span>
+          <div class="what">
+            <h3>고양시자원봉사센터 2026 시민참여 봉사활동 지원사업 선정·수행</h3>
+            <p>사업명 「간호사와 함께하는 ‘약손’ 건강 돌봄」 · 봉사자 10명 · 대상자 40명</p>
+          </div>
         </li>
-        <li class="hl">
-          <span class="yr">2026. 12.</span>
-          <span class="txt">대화노인종합복지관 협업 시작 — 덕이동 방문간호 봉사 3건으로 첫걸음</span>
+        <li class="reveal">
+          <span class="when">2026. 12.</span>
+          <div class="what">
+            <h3>대화노인종합복지관 협업 시작 <span class="tagline now">진행</span></h3>
+            <p>덕이동 방문간호 봉사 3건으로 첫걸음</p>
+          </div>
         </li>
       </ul>
-
-      <div class="note">
+      <p class="privacy-note" style="margin-top:28px;background:#fff;border:1px solid var(--line);color:var(--muted);font-size:13px;max-width:820px">
         위 연혁은 봉사단의 인증·수상과 봉사 활동 기록만 정리한 것입니다.
-      </div>
+      </p>
     </div>
   </section>
 
-  <section id="process">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow">방문간호 봉사 진행 방식</p>
-        <h2>「우리동네 건강지킴이」<br />한 분당 20~30분, 세 단계로 봅니다</h2>
-        <p class="lead">
-          측정값에 근거해 상담하고, 한 번의 방문으로 끝내지 않고 다음 방문에서 변화를 확인합니다.
-        </p>
-      </div>
-
-      <div class="steps">
-        <article class="step">
-          <span class="num">1</span>
-          <h3>기본 건강 체크</h3>
-          <span class="time">약 10분</span>
-          <p>혈압·맥박·산소포화도·혈당(가능 시)을 측정하고, 기존 질환과 현재 복용 중인 약을 확인합니다.</p>
-        </article>
-        <article class="step">
-          <span class="num">2</span>
-          <h3>1:1 맞춤 건강 상담</h3>
-          <span class="time">약 10분</span>
-          <p>측정값을 함께 보며 상담합니다. 정상 범위면 생활습관과 정서 상태를, 이상 수치면 고혈압·저혈압·당뇨 등의 위험과 치료 계획을 확인합니다.</p>
-        </article>
-        <article class="step">
-          <span class="num">3</span>
-          <h3>필요 시 의료·복지 연계</h3>
-          <span class="time">필요 시 10분</span>
-          <p>진료가 필요하면 진료과와 지역 병원을 안내하고, 돌봄이 필요하면 복지관·행정복지센터·보건소의 공적 돌봄 서비스로 연결합니다.</p>
-        </article>
-      </div>
-
-      <div class="principle">
-        <strong>기록과 이어짐 —</strong> 대상자별 측정값, 복약 상태, 특이사항과 “다음 방문에서 확인할 항목”을
-        운영일지로 남기고 협력 기관과 공유합니다. 낙상·영양·정서 위험은 다음 방문에서 우선 확인합니다.
-      </div>
-    </div>
-  </section>
-
+  <!-- ACTIVITIES -->
   <section id="activities">
     <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow">전체 활동 이력</p>
+      <div class="sec-head reveal">
+        <p class="eyebrow">활동 이력</p>
         <h2>2025–2026년 방문간호·의료봉사</h2>
         <p class="lead">기관 협업과 활동 내용 중심으로 정리했습니다. 대상 어르신의 개인정보는 포함하지 않습니다.</p>
       </div>
 
-      <ul class="tl">
-        <li>
-          <span class="date">2025. 03. 28.</span>
-          <div class="body">
-            <h3>문촌9종합사회복지관 「우리동네 건강지킴이」</h3>
-            <p>복지관 1층에서 건강팀·상담팀 2개 팀 운영. 바이탈 측정과 1차 상담, 필요 시 2차 상담으로 의료·복지 연계.</p>
-          </div>
-        </li>
-        <li>
-          <span class="date">2025. 05. 07.</span>
-          <div class="body">
-            <h3>2025 고바시V 참가 신청</h3>
-            <p>고양시자원봉사센터 주관 자원봉사 프로젝트에 단장 명의로 참가 신청.</p>
-          </div>
-        </li>
-        <li>
-          <span class="date">2026. 05. 24.</span>
-          <div class="body">
-            <h3>「간호사와 함께하는 ‘약손’ 건강 돌봄」 1회차 <span class="tag joint">다함봉사단 합동</span></h3>
-            <p>기초 건강 체크와 건강상담, 진료 지원. 봉사자 10명·대상자 30명.</p>
-          </div>
-        </li>
-        <li>
-          <span class="date">2026. 06. 28.</span>
-          <div class="body">
-            <h3>「약손」 건강 돌봄 2회차 <span class="tag joint">다함봉사단 합동</span></h3>
-            <p>진료·간호 행위와 복약·건강상담. 봉사자 10명·대상자 30명.</p>
-          </div>
-        </li>
-        <li>
-          <span class="date">2026. 07. 15. · 08. 18. · 09. 15.</span>
-          <div class="body">
-            <h3>문촌9단지 「찾아가는 건강톡톡」 방문간호</h3>
-            <p>월 1회 가정 방문. 바이탈·혈당 측정, 건강상태·복약 확인, 건강상담. 회차당 대상자 6명.</p>
-          </div>
-        </li>
-        <li>
-          <span class="date">2026. 09. 17.</span>
-          <div class="body">
-            <h3>창릉동 「찾아가는 의료봉사」 <span class="tag joint">합동</span></h3>
-            <p>고양시자원봉사센터·다함봉사단·창릉동 지역사회보장협의체와 함께 5가구 6명 방문. 혈압·혈당 측정, 건강상담, 복용약 확인·복약지도, 복지욕구 확인.</p>
-          </div>
-        </li>
-        <li>
-          <span class="date">2026. 10. 21.</span>
-          <div class="body">
-            <h3>문촌9복지관 협업 방문간호봉사</h3>
-            <p>대상자 5명. 바이탈·혈당, 복약·건강상담, 낙상·영양 위험 확인과 후속 점검 항목 정리.</p>
-          </div>
-        </li>
-        <li>
-          <span class="date">2026. 11. 25.</span>
-          <div class="body">
-            <h3>문촌9복지관 협업 방문간호봉사</h3>
-            <p>대상자 4명. 고혈당·화상·낙상 위험 대상자를 확인하고 치매가족휴가제 등 공적 돌봄 서비스 연계를 제안.</p>
-          </div>
-        </li>
-        <li>
-          <span class="date">2026. 11. 27.</span>
-          <div class="body">
-            <h3>2026 시민참여 봉사활동 지원사업 결과보고회</h3>
-            <p>고양시자원봉사센터 덕양분소. 지원사업 활동 결과 공유와 활동소감 발표.</p>
-          </div>
-        </li>
-        <li>
-          <span class="date">2026. 12. 11.</span>
-          <div class="body">
-            <h3>대화노인종합복지관 협업 · 덕이동 방문간호 봉사 3건 <span class="tag">진행</span></h3>
-            <p>협업 체결을 진행하며 덕이동 지역 방문간호 봉사 3건으로 시작. 정착되면 월 1회 정기 연계로 확대할 계획입니다.</p>
-          </div>
-        </li>
-      </ul>
+      <div class="acts">
+        <article class="act reveal">
+          <p class="date">2025. 03. 28.</p>
+          <h3>문촌9종합사회복지관 「우리동네 건강지킴이」</h3>
+          <p>복지관 1층에서 건강팀·상담팀 2개 팀 운영. 바이탈 측정과 1차 상담, 필요 시 2차 상담으로 의료·복지 연계.</p>
+        </article>
+        <article class="act reveal">
+          <p class="date">2025. 05. 07.</p>
+          <h3>2025 고바시V 참가 신청</h3>
+          <p>고양시자원봉사센터 주관 자원봉사 프로젝트에 단장 명의로 참가 신청.</p>
+        </article>
+        <article class="act reveal">
+          <p class="date">2026. 05. 24.</p>
+          <h3>「간호사와 함께하는 ‘약손’ 건강 돌봄」 1회차</h3>
+          <p>기초 건강 체크와 건강상담, 진료 지원. 봉사자 10명·대상자 30명.</p>
+          <div class="chips"><span class="chip">다함봉사단 합동</span><span class="chip">봉사자 10명</span></div>
+        </article>
+        <article class="act reveal">
+          <p class="date">2026. 06. 28.</p>
+          <h3>「약손」 건강 돌봄 2회차</h3>
+          <p>진료·간호 행위와 복약·건강상담. 봉사자 10명·대상자 30명.</p>
+          <div class="chips"><span class="chip">다함봉사단 합동</span><span class="chip">봉사자 10명</span></div>
+        </article>
+        <article class="act reveal">
+          <p class="date">2026. 07. 15. · 08. 18. · 09. 15.</p>
+          <h3>문촌9단지 「찾아가는 건강톡톡」 방문간호</h3>
+          <p>월 1회 가정 방문. 바이탈·혈당 측정, 건강상태·복약 확인, 건강상담. 회차당 대상자 6명.</p>
+          <div class="chips"><span class="chip">월 1회</span><span class="chip">회차당 6명</span></div>
+        </article>
+        <article class="act reveal">
+          <p class="date">2026. 09. 17.</p>
+          <h3>창릉동 「찾아가는 의료봉사」</h3>
+          <p>고양시자원봉사센터·다함봉사단·창릉동 지역사회보장협의체와 함께 5가구 6명 방문. 혈압·혈당 측정, 건강상담, 복용약 확인·복약지도, 복지욕구 확인.</p>
+          <div class="chips"><span class="chip">합동 봉사</span><span class="chip">5가구 6명</span></div>
+        </article>
+        <article class="act reveal">
+          <p class="date">2026. 10. 21.</p>
+          <h3>문촌9복지관 협업 방문간호봉사</h3>
+          <p>대상자 5명. 바이탈·혈당, 복약·건강상담, 낙상·영양 위험 확인과 후속 점검 항목 정리.</p>
+          <div class="chips"><span class="chip">대상자 5명</span></div>
+        </article>
+        <article class="act reveal">
+          <p class="date">2026. 11. 25.</p>
+          <h3>문촌9복지관 협업 방문간호봉사</h3>
+          <p>대상자 4명. 고혈당·화상·낙상 위험 대상자를 확인하고 치매가족휴가제 등 공적 돌봄 서비스 연계를 제안.</p>
+          <div class="chips"><span class="chip">대상자 4명</span></div>
+        </article>
+        <article class="act reveal">
+          <p class="date">2026. 11. 27.</p>
+          <h3>2026 시민참여 봉사활동 지원사업 결과보고회</h3>
+          <p>고양시자원봉사센터 덕양분소. 지원사업 활동 결과 공유와 활동소감 발표.</p>
+        </article>
+        <article class="act reveal">
+          <p class="date">2026. 12. 11.</p>
+          <h3>대화노인종합복지관 협업 · 덕이동 방문간호 봉사 3건</h3>
+          <p>협업 체결을 진행하며 덕이동 지역 방문간호 봉사 3건으로 시작. 정착되면 월 1회 정기 연계로 확대할 계획입니다.</p>
+          <div class="chips"><span class="chip">진행 중</span><span class="chip">3건</span></div>
+        </article>
+      </div>
     </div>
   </section>
 
-  <section id="press">
+  <!-- PRESS -->
+  <section id="press" class="section-soft">
     <div class="wrap">
-      <div class="sec-head">
+      <div class="sec-head reveal">
         <p class="eyebrow">공식 기록</p>
         <h2>공개된 기록으로 확인한 활동</h2>
         <p class="lead">봉사단의 활동을 직접 다룬 공식 기록만 실었습니다. 아래 링크는 원문으로 연결됩니다.</p>
       </div>
 
-      <div class="press">
-        <a class="press-card" href="https://blog.naver.com/goyangvc1365/224419950864" target="_blank" rel="noopener">
-          <span class="src">고양시자원봉사센터 공식 블로그</span><span class="dt">2026. 09. 22.</span>
-          <h3>시민참여 봉사활동 지원사업 9월 활동 공유</h3>
-          <p>9월 17일 동산간호봉사단의 「간호사와 함께하는 ‘약손’ 건강 돌봄」. 창릉동행정복지센터 협조로 독거어르신 가정 5곳을 방문해 건강상담과 복약지도, 간단한 운동을 안내했습니다.</p>
-          <span class="go">원문 보기 →</span>
-        </a>
+      <a class="press-card reveal" href="https://blog.naver.com/goyangvc1365/224419950864" target="_blank" rel="noopener">
+        <p class="src">고양시자원봉사센터 공식 블로그 <span>2026. 09. 22.</span></p>
+        <h3>시민참여 봉사활동 지원사업 9월 활동 공유</h3>
+        <p>9월 17일 동산간호봉사단의 「간호사와 함께하는 ‘약손’ 건강 돌봄」. 창릉동행정복지센터 협조로 독거어르신 가정 5곳을 방문해 건강상담과 복약지도, 간단한 운동을 안내했습니다.</p>
+        <span class="go">원문 보기
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+        </span>
+      </a>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">자주 묻는 질문</p>
+        <h2>협업과 참여, 먼저 확인해 보세요</h2>
+      </div>
+
+      <div class="faq-tabs reveal" role="tablist" aria-label="FAQ 분류">
+        <button class="faq-tab" role="tab" id="fq-1" aria-controls="fq-panel-1" aria-selected="true">협업·절차</button>
+        <button class="faq-tab" role="tab" id="fq-2" aria-controls="fq-panel-2" aria-selected="false" tabindex="-1">비용·준비물</button>
+        <button class="faq-tab" role="tab" id="fq-3" aria-controls="fq-panel-3" aria-selected="false" tabindex="-1">대상자·개인정보</button>
+        <button class="faq-tab" role="tab" id="fq-4" aria-controls="fq-panel-4" aria-selected="false" tabindex="-1">봉사 참여</button>
+      </div>
+
+      <div class="faq-panel is-active" id="fq-panel-1" role="tabpanel" aria-labelledby="fq-1">
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">기관 협업은 어떻게 시작하나요?<span class="pm" aria-hidden="true"></span></button>
+            <div class="faq-a"><div><p>전화(031-977-2332)나 이메일로 연락 주시면 방문 가능 일정과 대상자 규모를 함께 확인합니다. 복지관·행정복지센터·보건기관 어느 쪽이든 같은 방식으로 진행합니다.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">방문 일정은 누가 정하나요?<span class="pm" aria-hidden="true"></span></button>
+            <div class="faq-a"><div><p>협력 기관의 일정과 대상자 가정의 형편을 함께 맞춰 정합니다. 보통 월 1회 정기 방문으로 잡고, 필요하면 회차를 조정합니다.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">한 번 방문에 몇 가구를 보나요?<span class="pm" aria-hidden="true"></span></button>
+            <div class="faq-a"><div><p>회차당 4~6가구를 기준으로 진행해 왔습니다. 기관 요청과 그날 함께하는 봉사자 수에 따라 조정합니다.</p></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-panel" id="fq-panel-2" role="tabpanel" aria-labelledby="fq-2" hidden>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">협업에 비용이 있나요?<span class="pm" aria-hidden="true"></span></button>
+            <div class="faq-a"><div><p>없습니다. 자원봉사 활동으로 진행하며, 기관에 비용을 청구하지 않습니다.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">기관에서 준비할 것은 무엇인가요?<span class="pm" aria-hidden="true"></span></button>
+            <div class="faq-a"><div><p>대상자 추천과 방문 일정 협의, 그리고 방문 시 함께 안내해 주실 담당자 한 분이면 충분합니다.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">측정 장비는 누가 준비하나요?<span class="pm" aria-hidden="true"></span></button>
+            <div class="faq-a"><div><p>혈압계·산소포화도 측정기 등 기본 장비는 봉사단이 준비합니다. 혈당 측정은 기관 장비나 대상자 상황에 맞춰 진행합니다.</p></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-panel" id="fq-panel-3" role="tabpanel" aria-labelledby="fq-3" hidden>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">어떤 어르신이 대상인가요?<span class="pm" aria-hidden="true"></span></button>
+            <div class="faq-a"><div><p>거동이 불편해 병원 이용이 어려운 어르신, 복약 관리가 필요한 만성질환 어르신이 중심입니다. 기관에서 추천해 주시면 함께 확인합니다.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">대상자 개인정보는 어떻게 관리하나요?<span class="pm" aria-hidden="true"></span></button>
+            <div class="faq-a"><div><p>대상 어르신의 성명·연락처·질환·검사 결과는 대외 자료에 공개하지 않습니다. 활동은 기관 협업과 방문 건수, 활동 내용 중심으로 안내합니다.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">방문 후 기록은 어떻게 공유되나요?<span class="pm" aria-hidden="true"></span></button>
+            <div class="faq-a"><div><p>대상자별 측정값, 복약 상태, 특이사항과 다음 방문 확인 항목을 운영일지로 남기고 협력 기관과 공유합니다.</p></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-panel" id="fq-panel-4" role="tabpanel" aria-labelledby="fq-4" hidden>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">간호사가 아니어도 참여할 수 있나요?<span class="pm" aria-hidden="true"></span></button>
+            <div class="faq-a"><div><p>네. 간호·의료 인력이 측정과 상담을 맡고, 지역 봉사자들이 방문 안내와 기록 정리 등 현장에서 함께합니다.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">봉사자는 어떤 일을 하나요?<span class="pm" aria-hidden="true"></span></button>
+            <div class="faq-a"><div><p>방문 안내, 기록 정리, 이동 지원 등 그날 함께할 일을 맡습니다. 처음 참여하시면 역할을 미리 안내드립니다.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">어떻게 참여를 신청하나요?<span class="pm" aria-hidden="true"></span></button>
+            <div class="faq-a"><div><p>전화(031-977-2332)나 이메일(yampar@gmail.com)로 연락 주시면 다음 방문 일정과 역할을 안내드립니다.</p></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-bar">
+        <span><strong>문의처</strong></span>
+        <a href="tel:0319772332">031-977-2332</a>
+        <span style="color:#C7CBD3">|</span>
+        <a href="mailto:yampar@gmail.com">yampar@gmail.com</a>
       </div>
     </div>
   </section>
 
-  <section class="contact" id="contact">
-    <div class="wrap">
-      <p class="eyebrow" style="color:#9FC3BF">기관 협업 및 참여 문의</p>
-      <h2>함께할 기관과 봉사자를 기다립니다.</h2>
-      <p class="lead">
-        복지관·행정복지센터·보건기관과의 방문간호 협업, 간호사·간호학생 봉사 참여를 환영합니다.
-        대상자 발굴부터 일정 조율까지 함께 맞춰 진행합니다.
-      </p>
-
-      <div class="contact-grid">
-        <div>
-          <div class="k">전화</div>
-          <div class="v"><a href="tel:01073212949">010-7321-2949</a><small>동산 간호봉사단 대표</small></div>
-        </div>
-        <div>
-          <div class="k">이메일</div>
-          <div class="v"><a href="mailto:yampar@gmail.com">yampar@gmail.com</a></div>
-        </div>
-        <div>
-          <div class="k">활동 지역</div>
-          <div class="v">고양특례시 일원<small>문촌9 · 창릉동 · 덕이동 (협력 기관 일정에 따름)</small></div>
-        </div>
+  <!-- FINAL CTA -->
+  <section class="final">
+    <div class="wrap final-inner">
+      <h2>함께할 기관과 봉사자를 기다립니다</h2>
+      <p>복지관·행정복지센터·보건기관과의 방문간호 협업, 간호사·지역 봉사자 참여를 환영합니다. 대상자 발굴부터 일정 조율까지 함께 맞춰 진행합니다.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="tel:0319772332">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          031-977-2332
+        </a>
+        <a class="btn btn-on-dark" href="mailto:yampar@gmail.com">이메일로 문의</a>
       </div>
+      <p class="tiny">동산 간호봉사단 · 고양특례시 일원에서 활동합니다</p>
     </div>
   </section>
 
 </main>
 
-<footer>
+<footer class="site-footer">
   <div class="wrap">
-    <div>
-      동산 간호봉사단 · 지역사회 건강을 살피는 간호·의료 자원봉사단<br />
-      고양특례시 일원에서 활동합니다 · <a href="tel:01073212949">010-7321-2949</a> · <a href="mailto:yampar@gmail.com">yampar@gmail.com</a>
+    <div class="footer-top">
+      <a class="brand" href="#top" aria-label="동산 간호봉사단 홈">
+        <svg class="mark" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#3366FF"/>
+          <path d="M32 48.6c-.9 0-1.8-.34-2.45-.97L19.1 36.9c-3.8-3.66-4-9.5-.44-13.06 3.4-3.4 8.96-3.26 12.27.49l1.07 1.2 1.07-1.2c3.31-3.75 8.87-3.89 12.27-.49 3.56 3.56 3.36 9.4-.44 13.06L34.45 47.63c-.65.63-1.55.97-2.45.97z" fill="#fff" opacity=".96"/>
+          <polyline points="23.5,31.6 28.4,31.6 30.6,27.3 33.4,36.4 35.6,31.6 40.5,31.6" fill="none" stroke="#3366FF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>
+          <span class="brand-name">동산 간호봉사단</span>
+          <span class="brand-sub">DONGSAN NURSING VOLUNTEERS</span>
+        </span>
+      </a>
+      <nav class="footer-links" aria-label="바로가기">
+        <a href="#about">소개</a>
+        <a href="#areas">활동 영역</a>
+        <a href="#process">진행 방식</a>
+        <a href="#faq">FAQ</a>
+      </nav>
     </div>
-    <div>© 2026 동산 간호봉사단</div>
+    <div class="footer-meta">
+      <span>동산 간호봉사단 · 지역사회 건강을 살피는 간호·의료 자원봉사단</span>
+      <span>고양특례시 일원에서 활동합니다 · <a href="tel:0319772332">031-977-2332</a> · <a href="mailto:yampar@gmail.com">yampar@gmail.com</a></span>
+    </div>
+    <p class="copyright">© 2026 동산 간호봉사단</p>
   </div>
 </footer>
 
+<div class="fbar" id="fbar" role="region" aria-label="빠른 문의">
+  <div class="fbar-text">
+    <span class="k">협업 · 참여 문의</span>
+    <span class="v">031-977-2332</span>
+  </div>
+  <div class="fbar-actions">
+    <a class="btn btn-primary" href="tel:0319772332">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+      전화하기
+    </a>
+    <a class="btn btn-on-dark" href="mailto:yampar@gmail.com">이메일</a>
+  </div>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* sticky header shadow */
+  var header = document.querySelector('.site-header');
+  var fbar = document.getElementById('fbar');
+  function onScroll() {
+    var y = window.scrollY || window.pageYOffset;
+    if (header) header.classList.toggle('is-scrolled', y > 8);
+    if (fbar) fbar.classList.toggle('show', y > window.innerHeight * 0.7);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* generic tab widget */
+  function initTabs(tabSelector, panelSelector, wrapSelector) {
+    var tabs = Array.prototype.slice.call(document.querySelectorAll(tabSelector));
+    if (!tabs.length) return;
+    function activate(tab, focus) {
+      tabs.forEach(function (t) {
+        var selected = t === tab;
+        t.setAttribute('aria-selected', selected ? 'true' : 'false');
+        t.tabIndex = selected ? 0 : -1;
+        var panel = document.getElementById(t.getAttribute('aria-controls'));
+        if (panel) {
+          panel.classList.toggle('is-active', selected);
+          if (panel.hasAttribute('hidden') || selected) panel.hidden = !selected;
+        }
+      });
+      if (focus) tab.focus();
+    }
+    tabs.forEach(function (tab, i) {
+      tab.addEventListener('click', function () { activate(tab, false); });
+      tab.addEventListener('keydown', function (e) {
+        var next = null;
+        if (e.key === 'ArrowRight') next = tabs[(i + 1) % tabs.length];
+        else if (e.key === 'ArrowLeft') next = tabs[(i - 1 + tabs.length) % tabs.length];
+        else if (e.key === 'Home') next = tabs[0];
+        else if (e.key === 'End') next = tabs[tabs.length - 1];
+        if (next) { e.preventDefault(); activate(next, true); }
+      });
+    });
+  }
+  initTabs('#areas [role="tab"]');
+  initTabs('#faq .faq-tab');
+
+  /* faq accordion */
+  document.querySelectorAll('.faq-item').forEach(function (item) {
+    var q = item.querySelector('.faq-q');
+    if (!q) return;
+    q.addEventListener('click', function () {
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* first faq item open */
+  var first = document.querySelector('#fq-panel-1 .faq-item');
+  if (first) {
+    first.classList.add('open');
+    var fq = first.querySelector('.faq-q');
+    if (fq) fq.setAttribute('aria-expanded', 'true');
+  }
+
+  /* reveal on scroll */
+  var els = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    els.forEach(function (el) { io.observe(el); });
+  } else {
+    els.forEach(function (el) { el.classList.add('in'); });
+  }
+})();
+</script>
 </body>
 </html>

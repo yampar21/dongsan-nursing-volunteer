@@ -1,5 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="동산 간호봉사단">
-  <rect width="64" height="64" rx="15" fill="#12726C"/>
-  <path d="M32 49.5c-.9 0-1.8-.35-2.45-1L18.6 37.1c-3.9-3.75-4.1-9.75-.45-13.4 3.5-3.5 9.2-3.35 12.6.5l1.25 1.4 1.25-1.4c3.4-3.85 9.1-4 12.6-.5 3.65 3.65 3.45 9.65-.45 13.4l-10.95 11.4c-.65.65-1.55 1-2.45 1z" fill="#FFFFFF"/>
-  <polyline points="22.5,31.5 28.5,31.5 31,26.5 34,37.5 36.5,31.5 42,31.5" fill="none" stroke="#FD5F52" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4E7BFF"/>
+      <stop offset="1" stop-color="#2A55D6"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#g)"/>
+  <path d="M32 48.6c-.9 0-1.8-.34-2.45-.97L19.1 36.9c-3.8-3.66-4-9.5-.44-13.06 3.4-3.4 8.96-3.26 12.27.49l1.07 1.2 1.07-1.2c3.31-3.75 8.87-3.89 12.27-.49 3.56 3.56 3.36 9.4-.44 13.06L34.45 47.63c-.65.63-1.55.97-2.45.97z" fill="#FFFFFF"/>
+  <polyline points="23.5,31.6 28.4,31.6 30.6,27.3 33.4,36.4 35.6,31.6 40.5,31.6" fill="none" stroke="#3366FF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
