@@ -152,6 +152,12 @@
     .hero-stats div:nth-child(n+3){border-top:1px solid rgba(255,255,255,.08)}
     .hero-stats b{font-size:21px}
   }
+  @media (max-width:480px){
+    .hero-cta{flex-direction:column;width:100%;gap:10px}
+    .hero-cta .btn{width:100%}
+    .hero-stats div{padding:18px 16px}
+    .hero-stats span{font-size:12px;line-height:1.5}
+  }
 
   /* ---------- section shell ---------- */
   section{padding:clamp(64px,8vw,112px) 0}
@@ -353,6 +359,7 @@
   .contact-bar strong{color:var(--ink);font-weight:700;margin-right:6px}
   .contact-bar a{color:var(--ink);font-weight:600;border-bottom:1px solid #D6D9DF}
   .contact-bar a:hover{color:var(--blue);border-color:var(--blue-200)}
+  @media (max-width:560px){.contact-bar{gap:8px 10px;padding:18px 20px}.contact-bar .sep{display:none}}
 
   /* ---------- final cta ---------- */
   .final{
@@ -1006,7 +1013,7 @@
       <div class="contact-bar">
         <span><strong>문의처</strong></span>
         <a href="tel:0319772332">031-977-2332</a>
-        <span style="color:#C7CBD3">|</span>
+        <span class="sep" style="color:#C7CBD3">|</span>
         <a href="mailto:yampar@gmail.com">yampar@gmail.com</a>
       </div>
     </div>
